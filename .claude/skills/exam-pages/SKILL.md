@@ -77,6 +77,7 @@ You write the **content** as a JSON spec; `build.mjs` does everything mechanical
 
 - `points` on mc/match is **per item**; match points split evenly across labels. `answer` in mc is a 0-based index. Match `answers` must be exact strings from `choices`. `short` is the label in the score table (defaults to `title`).
 - Quiz text (`q`, `options`, `text`) is plain text. `html`, `intro`, `explain`, `answer` are HTML.
+- Optional `fig` (HTML, usually inline SVG) on mc/open questions, match items and study `bank` items – shown under the question text (and in the answer key). Use it for diagrams/graphs (math). Draw with `stroke="currentColor"` so it works in dark mode; `class="hl"` paints in the subject color; Hebrew `<text>` needs `direction="rtl"`. For lots of figures, generate the spec with a small script in the topics folder.
 
 ## HTML classes for study content (from `content.css`)
 

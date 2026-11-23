@@ -15,9 +15,9 @@
       let answered = 0, right = 0;
       box.innerHTML = `<div class="mini-head"><span>🧠 בדוק את עצמך</span><span class="mini-score"></span></div>` +
         pickIdx.map((qi, n) => {
-          const [q, c, d] = pool[qi];
+          const [q, c, d, , fig] = pool[qi];
           const opts = shuffle([c, ...d]);
-          return `<div class="mq" data-q="${qi}"><div class="mq-stem">${n+1}. ${esc(q)}</div>` +
+          return `<div class="mq" data-q="${qi}"><div class="mq-stem">${n+1}. ${esc(q)}</div>${fig ? `<div class="fig">${fig}</div>` : ""}` +
             opts.map((o, j) => `<button type="button" class="mo" data-ok="${o === c ? 1 : 0}">${LET[j]}. ${esc(o)}</button>`).join("") +
             `<div class="mfb"></div></div>`;
         }).join("") +

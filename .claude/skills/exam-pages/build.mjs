@@ -121,7 +121,7 @@ if (study) {
         bank[secNo] = sec.bank.map((b, k) => {
           need(b.q && b.a && Array.isArray(b.wrong) && b.wrong.length >= 2, `study section ${secNo} bank #${k + 1}: needs q, a, wrong[≥2]`);
           if (b.wrong && b.wrong.includes(b.a)) errors.push(`study section ${secNo} bank #${k + 1}: correct answer also listed as wrong`);
-          return [b.q, b.a, b.wrong, b.explain || ""];
+          return b.fig ? [b.q, b.a, b.wrong, b.explain || "", b.fig] : [b.q, b.a, b.wrong, b.explain || ""];
         });
         studyBody += `\n<div class="mini" data-sec="${secNo}"></div>\n`;
       }
@@ -153,6 +153,8 @@ ${tpl("study.js")}</script>`,
 
 // ---------- quiz ----------
 const LETTERS = "אבגדהוזח";
+// optional per-question figure (trusted HTML/inline SVG from the spec)
+const figHtml = (q) => (q.fig ? `<div class="fig">${q.fig}</div>` : "");
 
 async function buildQuiz(quiz, v) {
   const salt = multi ? `${spec.id}|v${v + 1}|` : spec.id + "|";
@@ -172,8 +174,8 @@ async function buildQuiz(quiz, v) {
         const id = "q" + ++idc; qn++;
         need(Array.isArray(q.options) && q.options.length >= 2 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length,
           `${where}mc question ${qn}: needs options[] and a valid 0-based answer index`);
-        items.push({ id, text: q.q, options: q.options, h: await sha(`mc|${id}|${q.answer}`) });
-        ans += `<div class="a"><b class="n">${qn}.</b> ${esc(q.q)}<br>✅ <b>${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</b>${q.explain ? `<br>${q.explain}` : ""}</div>\n`;
+        items.push({ id, text: q.q, options: q.options, h: await sha(`mc|${id}|${q.answer}`), ...(q.fig ? { fig: q.fig } : {}) });
+        ans += `<div class="a"><b class="n">${qn}.</b> ${esc(q.q)}${figHtml(q)}<br>✅ <b>${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</b>${q.explain ? `<br>${q.explain}` : ""}</div>\n`;
       }
       const smax = sec.points * items.length;
       cfgSections.push({ type: "mc", title: sec.title, short: sec.short || sec.title, points: sec.points, max: smax,
@@ -186,8 +188,8 @@ async function buildQuiz(quiz, v) {
         const id = "m" + ++idc; qn++;
         need(Array.isArray(q.answers) && q.answers.length === (sec.labels || []).length, `${where}match item ${qn}: answers[] must have one entry per label`);
         (q.answers || []).forEach((a) => need((sec.choices || []).includes(a), `${where}match item ${qn}: answer "${a}" is not in choices[]`));
-        items.push({ id, text: q.text, h: await Promise.all((q.answers || []).map((a, k) => sha(`m|${id}|${k}|${a}`))) });
-        ans += `<div class="a"><b class="n">${qn}.</b> <span class="${sec.quote ? "serif" : ""}">${esc(q.text)}</span><br>` +
+        items.push({ id, text: q.text, ...(q.fig ? { fig: q.fig } : {}), h: await Promise.all((q.answers || []).map((a, k) => sha(`m|${id}|${k}|${a}`))) });
+        ans += `<div class="a"><b class="n">${qn}.</b> <span class="${sec.quote ? "serif" : ""}">${esc(q.text)}</span>${figHtml(q)}<br>` +
           (sec.labels || []).map((l, k) => `${esc(l.replace(/[?:]\s*$/, ""))}: <b>${esc(q.answers?.[k])}</b>`).join(" · ") +
           `${q.explain ? `<br>${q.explain}` : ""}</div>\n`;
       }
@@ -215,9 +217,9 @@ async function buildQuiz(quiz, v) {
           }
           groups.push([...hs]);
         }
-        items.push({ id, text: q.q, points: q.points, need: needN, bonus: !!q.bonus, groups });
+        items.push({ id, text: q.q, points: q.points, need: needN, bonus: !!q.bonus, groups, ...(q.fig ? { fig: q.fig } : {}) });
         if (q.bonus) sbonus += q.points; else smax += q.points;
-        ans += `<div class="a"><b class="n">${q.bonus ? "בונוס:" : label + "."}</b> ${esc(q.q)} <small>(${q.points} נק')</small><br>${q.answer || ""}` +
+        ans += `<div class="a"><b class="n">${q.bonus ? "בונוס:" : label + "."}</b> ${esc(q.q)} <small>(${q.points} נק')</small>${figHtml(q)}<br>${q.answer || ""}` +
           `<p><b>רעיונות מרכזיים לבדיקה</b> (צריך ${needN}):</p><ul>${(q.groups || []).map((g) => `<li>${esc(g.idea || (g.keywords || []).join(" / "))}</li>`).join("")}</ul></div>\n`;
       }
       cfgSections.push({ type: "open", title: sec.title, short: sec.short || sec.title, max: smax,

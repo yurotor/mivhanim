@@ -33,6 +33,7 @@ CFG.sections.forEach(sec => {
       const label = q.bonus ? "בונוס:" : (++num) + ".";
       d.innerHTML = `<div class="stem">${label} ${esc(q.text)} <span class="pts">${fmt(q.points)} נק'</span></div><textarea name="${q.id}" placeholder="כתבו כאן את התשובה..."></textarea><div class="fb"></div>`;
     }
+    if (q.fig) { const f = document.createElement("div"); f.className = "fig"; f.innerHTML = q.fig; d.firstElementChild.after(f); }
     box.appendChild(d);
   });
 });

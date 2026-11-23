@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בוחן (גרסה ג) – מתמטיקה</title>
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../content.css">
+</head>
+<body class="doc" style="--subj:#7c3aed">
+<main class="wrap">
+<a class="back" href="../../exam.html?id=2026-11-26-math">→ חזרה למבחן במתמטיקה</a>
+<section class="hero">
+  <span class="tag">מתמטיקה · בוחן תרגול</span>
+  <h1>בוחן תרגול במתמטיקה – כיתה ח – גרסה ג</h1>
+  <div class="hero-facts"><span>יחס, פרופורציה וקנה מידה · אחוזים · פיתגורס · סטטיסטיקה · זוויות בין מקבילים · קריאת גרפים · גליל · מבוא לפונקציה</span><span>100 נקודות + 6 בונוס</span></div>
+  <div class="namebox"><label for="name">שם:</label><input type="text" id="name" autocomplete="off"></div>
+</section>
+<nav class="subnav" aria-label="חומרי המבחן"><a href="study.html">📖 עזר ללמידה</a><a href="quiz-1.html" aria-current="page">✏️ בוחן</a><a href="answers.html#v3">✅ תשובות</a></nav>
+<nav class="vernav" aria-label="גרסאות הבוחן"><a href="quiz-1.html" data-v="1">גרסה א</a><a href="quiz-2.html" data-v="2">גרסה ב</a><a href="quiz-3.html" aria-current="page" data-v="3">גרסה ג</a></nav>
+
+<div id="result" aria-live="polite"></div>
+
+<form id="quiz" autocomplete="off">
+<div id="sections"></div>
+
+<div class="actions">
+  <button type="submit" id="submit">הגשה וחישוב ציון</button>
+  <button type="button" id="reset">התחלה מחדש</button>
+</div>
+<p class="note">בשאלות הפתוחות הציון מחושב אוטומטית לפי הרעיונות המרכזיים שמופיעים בתשובה, ולכן הוא משוער. כדאי שמבוגר יעבור על התשובות מול דף התשובות.</p>
+</form>
+</main>
+<script>
+const CFG = {"id":"2026-11-26-math:v3","salt":"2026-11-26-math|v3|","max":100,"sections":[{"type":"mc","title":"חלק א: שאלות אמריקאיות","short":"חלק א – אמריקאיות","points":4,"max":40,"sub":"4 נק' לכל שאלה – 40 נק'","items":[{"id":"q1","text":"היחס בין מספר הבנים למספר הבנות בחוג הוא 4:5. בחוג 20 בנות. כמה ילדים יש בחוג בסך הכול?","options":["25","36","45","16"],"h":"3cb2076c4a37efcad32ff43169d163ed8241a17b4e0999f02e42c3bb1182ebf4"},{"id":"q2","text":"במפה בקנה מידה 1:20,000. המרחק במציאות 3 ק\"מ. מה המרחק במפה?","options":["1.5 ס\"מ","60 ס\"מ","15 ס\"מ","150 ס\"מ"],"h":"210d7a3004ab073b4c4d5f882e554fc5fedc80b1ef2e6eca6313e29dead95a1d"},{"id":"q3","text":"40% ממספר שווים ל-28. מהו המספר?","options":["11.2","68","112","70"],"h":"6b148a0259e609e5e9dd81c62e64e963084ce67a239d804d91542bbb623a0415"},{"id":"q4","text":"מחיר ספר אחרי התייקרות של 20% הוא 90 ש\"ח. מה היה המחיר לפני ההתייקרות?","options":["72 ש\"ח","75 ש\"ח","70 ש\"ח","108 ש\"ח"],"h":"257eb7dbb0c1af496208332411ff5fba90fe18288ca942623961defff56ca045"},{"id":"q5","text":"איזה מהמשולשים הבאים (אורכי הצלעות) הוא ישר-זווית?","options":["4, 5, 6","6, 8, 12","7, 24, 25","5, 10, 12"],"h":"f2238d2f51137d7fb42bb8007fe335f76453bf800695f106fe842d409155d4df"},{"id":"q6","text":"בכיתה 25 תלמידים. השכיחות היחסית של הציון 9 היא 24%. כמה תלמידים קיבלו 9?","options":["24","9","6","4"],"h":"da4937ef8e16c56bb6136fb42681521b06d66a5ff18dac0c6e464612c3fb657a"},{"id":"q7","text":"נתונה הסדרה 30, 50, 110, 20, 30, 40. מה נכון?","options":["הממוצע גדול מהחציון, והחציון גדול מהשכיח","החציון גדול מהממוצע","השכיח גדול מהחציון","הממוצע, החציון והשכיח שווים"],"h":"652016beb17b329879e8d74e1ee981c514a6318c4d981df006674bb69671e13c"},{"id":"q8","text":"בסרטוט a ∥ b. מהו α?","options":["65°","115°","25°","135°"],"h":"50d5f2d8ea71809c4944b6d627e5e60c020788413aa423f15b57b8a99c7a910e","fig":"\u003csvg viewBox=\"0 0 330 210\" width=\"330\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" font-size=\"14\" direction=\"ltr\" role=\"img\">\u003cline x1=\"20\" y1=\"60\" x2=\"310\" y2=\"60\"/>\u003cline x1=\"20\" y1=\"150\" x2=\"310\" y2=\"150\"/>\u003cline x1=\"228.7\" y1=\"19\" x2=\"108.3\" y2=\"191\"/>\u003ctext x=\"10\" y=\"60\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"700\">a\u003c/text>\u003ctext x=\"10\" y=\"150\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"700\">b\u003c/text>\u003cpath d=\"M215,60 A15 15 0 0 0 208.6,47.7\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"235.8\" y=\"41.3\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">65°\u003c/text>\u003cpath d=\"M128.4,162.3 A15 15 0 0 0 152,150\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"150\" y=\"175\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">α\u003c/text>\u003c/svg>"},{"id":"q9","text":"הגרף מתאר את נפח המים במיכל (בליטרים) לפי הזמן (בדקות). בכמה ליטרים לדקה ירד נפח המים בחמש הדקות הראשונות?","options":["10","20","50","100"],"h":"706422254140cf7426c971c5f07b38d18a29a4b7a9ff5ed1c4625ddddada070f","fig":"\u003csvg viewBox=\"0 0 360 250\" width=\"360\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" font-size=\"14\" direction=\"ltr\" role=\"img\">\u003cline x1=\"50\" y1=\"28\" x2=\"50\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"50\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">0\u003c/text>\u003cline x1=\"78.6\" y1=\"28\" x2=\"78.6\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"78.6\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">1\u003c/text>\u003cline x1=\"107.2\" y1=\"28\" x2=\"107.2\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"107.2\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">2\u003c/text>\u003cline x1=\"135.8\" y1=\"28\" x2=\"135.8\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"135.8\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">3\u003c/text>\u003cline x1=\"164.4\" y1=\"28\" x2=\"164.4\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"164.4\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">4\u003c/text>\u003cline x1=\"193\" y1=\"28\" x2=\"193\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"193\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">5\u003c/text>\u003cline x1=\"221.6\" y1=\"28\" x2=\"221.6\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"221.6\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">6\u003c/text>\u003cline x1=\"250.2\" y1=\"28\" x2=\"250.2\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"250.2\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">7\u003c/text>\u003cline x1=\"278.8\" y1=\"28\" x2=\"278.8\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"278.8\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">8\u003c/text>\u003cline x1=\"307.4\" y1=\"28\" x2=\"307.4\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"307.4\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">9\u003c/text>\u003cline x1=\"336\" y1=\"28\" x2=\"336\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"336\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">10\u003c/text>\u003cline x1=\"50\" y1=\"210\" x2=\"336\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"210\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">0\u003c/text>\u003cline x1=\"50\" y1=\"187.3\" x2=\"336\" y2=\"187.3\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"187.3\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">20\u003c/text>\u003cline x1=\"50\" y1=\"164.5\" x2=\"336\" y2=\"164.5\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"164.5\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">40\u003c/text>\u003cline x1=\"50\" y1=\"141.8\" x2=\"336\" y2=\"141.8\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"141.8\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">60\u003c/text>\u003cline x1=\"50\" y1=\"119\" x2=\"336\" y2=\"119\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"119\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">80\u003c/text>\u003cline x1=\"50\" y1=\"96.3\" x2=\"336\" y2=\"96.3\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"96.3\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">100\u003c/text>\u003cline x1=\"50\" y1=\"73.5\" x2=\"336\" y2=\"73.5\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"73.5\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">120\u003c/text>\u003cline x1=\"50\" y1=\"50.8\" x2=\"336\" y2=\"50.8\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"50.8\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">140\u003c/text>\u003cline x1=\"50\" y1=\"28\" x2=\"336\" y2=\"28\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"28\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">160\u003c/text>\u003cline x1=\"50\" y1=\"210\" x2=\"344\" y2=\"210\"/>\u003cline x1=\"50\" y1=\"210\" x2=\"50\" y2=\"16\"/>\u003ctext x=\"190\" y=\"242\" stroke=\"none\" direction=\"rtl\" unicode-bidi=\"embed\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-weight=\"700\">זמן (דקות)\u003c/text>\u003ctext x=\"100\" y=\"10\" stroke=\"none\" direction=\"rtl\" unicode-bidi=\"embed\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-weight=\"700\">נפח (ליטרים)\u003c/text>\u003cpolyline points=\"50,39.4 193,153.1 278.8,153.1 336,84.9\" stroke-width=\"2.5\" class=\"hl\" stroke-linejoin=\"round\"/>\u003ccircle cx=\"50\" cy=\"39.4\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003ccircle cx=\"193\" cy=\"153.1\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003ccircle cx=\"278.8\" cy=\"153.1\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003ccircle cx=\"336\" cy=\"84.9\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003c/svg>"},{"id":"q10","text":"איזה משפט נכון לגבי פונקציה?","options":["לכל ערך של y מתאים ערך אחד בלבד של x","לכל ערך של x מתאים ערך אחד בלבד של y","הגרף של פונקציה הוא תמיד קו ישר","בטבלה של פונקציה אסור ששני ערכי y יהיו שווים"],"h":"0391f11eaf11f5306599c363bd92c797ed884e6e7651d742b1a783d65dc6415f"}]},{"type":"match","title":"חלק ב: בסרטוט a ∥ b. התאימו לכל זוג זוויות את הסוג ואת הקשר","short":"חלק ב – זוגות זוויות","points":4,"max":16,"quote":false,"labels":["סוג הזוג:","הקשר:"],"choices":["מתאימות","מתחלפות","צמודות","קודקודיות","שוות זו לזו","סכומן 180°"],"sub":"4 נק' לכל פריט – 16 נק'","items":[{"id":"m11","text":"זוויות 1 ו-5","fig":"\u003csvg viewBox=\"0 0 330 210\" width=\"330\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" font-size=\"14\" direction=\"ltr\" role=\"img\">\u003cline x1=\"20\" y1=\"60\" x2=\"310\" y2=\"60\"/>\u003cline x1=\"20\" y1=\"150\" x2=\"310\" y2=\"150\"/>\u003cline x1=\"228.7\" y1=\"19\" x2=\"108.3\" y2=\"191\"/>\u003ctext x=\"10\" y=\"60\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"700\">a\u003c/text>\u003ctext x=\"10\" y=\"150\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"700\">b\u003c/text>\u003cpath d=\"M208.6,47.7 A15 15 0 0 0 185,60\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"188\" y=\"36.9\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">1\u003c/text>\u003cpath d=\"M215,60 A15 15 0 0 0 208.6,47.7\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"223.1\" y=\"48\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">2\u003c/text>\u003cpath d=\"M185,60 A15 15 0 0 0 191.4,72.3\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"176.9\" y=\"72\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">3\u003c/text>\u003cpath d=\"M191.4,72.3 A15 15 0 0 0 215,60\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"212\" y=\"83.1\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">4\u003c/text>\u003cpath d=\"M145.6,137.7 A15 15 0 0 0 122,150\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"125\" y=\"126.9\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">5\u003c/text>\u003cpath d=\"M152,150 A15 15 0 0 0 145.6,137.7\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"160\" y=\"138\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">6\u003c/text>\u003cpath d=\"M122,150 A15 15 0 0 0 128.4,162.3\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"113.9\" y=\"162\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">7\u003c/text>\u003cpath d=\"M128.4,162.3 A15 15 0 0 0 152,150\" stroke-width=\"1.5\" class=\"hl\"/>\u003ctext x=\"149\" y=\"173.1\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" class=\"hl\" font-weight=\"700\">8\u003c/text>\u003c/svg>","h":["b216fc4f646aa209ebc2120ed05e6e75e1e62008b2d303a629e115343c36f144","72efb5c1e833a031d931f401504e47437e749f09f375d6cfded979a6f24b990f"]},{"id":"m12","text":"זוויות 3 ו-6","h":["e0c03c27cabe677ae12e5f0bb05a6313418ec728398bd5b96e3717b0d2d91f8b","a08ef61fc10a7e648f0a7ea227288ee564b9212f1025d8887fde748350afb5cb"]},{"id":"m13","text":"זוויות 1 ו-2","h":["bdf99f8775e55ea70362ee58e9e8fb2ab0a25895e192a8e2ee82da840ab00b91","0f378ab26cda97dbef8405ce0d7d386900f01580fb5b3e6f02d03de09cf2029a"]},{"id":"m14","text":"זוויות 2 ו-3","h":["eb05be7c8c7477e39f73ffca1ded21bb1aecff0f5fcb23d04f1816b6b35ba399","0ffac53b923bc8b4ca80a7e6fd9f13c7e110d75cfedc6c3355513ae2ab207f36"]}]},{"type":"open","title":"חלק ג: שאלות פתוחות (כתבו את הדרך ואת התשובות הסופיות כמספרים)","short":"חלק ג – פתוחות","max":44,"sub":"44 נק' + 6 בונוס","items":[{"id":"o15","text":"מחיר מכונת כביסה 2400 ש\"ח. (א) המחיר התייקר ב-5%. מה המחיר החדש? (ב) אחר כך המחיר החדש הוזל ב-5%. מה המחיר הסופי? (ג) הסבירו למה המחיר הסופי לא חזר להיות 2400 ש\"ח.","points":11,"need":3,"bonus":false,"groups":[["7594fa332d78381ef1e31964ce027d7ba04df823e17579d2ae3411895654b7a5","35f6f0dd31b1951ec7edbf48bd7138c4219d13885eea62b75789aa40a6b68fba"],["636be924390e0fcfe58390c292034b504f2ad77cffb02d7b5fb122567426aa4d","a2821e15c3a1b327336717ae6959e5d6db3d81952e8dd114d2bd60366961777c"],["ea8ef5eb81a11156cbf63036e1a4be39956945ca377385a617c23c629a0cf51b","3f30ae401d5096eaa5365a2792023f3deed8a9ab03766526841ef1ec9ab1f1a9","1825537108d80b83b1563322b58a71f07b46bbe7a4596dd5397e23e6da0eb397","eeedf26164b48601c9741d33652c7016d0e036faa0936396d21a050ed4362c29","5beae3790152263b4e60b2016a5cf79f238131588733d18f868d8e98bb42f511"]]},{"id":"o16","text":"ספינה יצאה מנמל ושטה 150 ק\"מ צפונה, ואחר כך 360 ק\"מ מזרחה. (א) מה המרחק בקו ישר בין הספינה לנמל? (ב) בכמה ק\"מ קצרה יותר הדרך חזרה בקו ישר לעומת חזרה באותה הדרך שבה הגיעה? הראו את דרך החישוב.","points":11,"need":3,"bonus":false,"groups":[["8f688cc714cc96bfcd0104d9bb7b80205ac9359d751f19279cae9af8be8929b8"],["147005158d7710ae1574590d0f15b0314cadf9f8b4fd1f0de40e9eb6f3b4c76f"],["659612234178d91efbc7bd17f93271871e0b30a6cba7860b4f9c8306e6ade38e","93cd25b5005179cf3e516c50cf2cd17ae7cac34baa483bbd77d86e2b10bb9290","bdc156ad5277c39a57134aeab74d50d8220541b900b47e3df5a5bd3bf41a087b","1fa37a579ebad788495f32e7392d13c89dca50b7f44efe9bba7460c16ab73d3d","40b9b8dfd85119ad8a2786f7b4c95c9e42fa9efce59e28da201f77f4be51f775","95b74e65252de2d95dc616aeb0a2c92c3bf12d7872390e133f31509e35538b94","dc6dd6c9d7bbe4928bdc3fa27f7ff7d19f63c067e9b6b235110fe3c75e414534"]]},{"id":"o17","text":"שטח המעטפת של גליל הוא 942 סמ\"ר וגובהו 15 ס\"מ (π ≈ 3.14). (א) מצאו את היקף הבסיס ואת הרדיוס. (ב) חשבו את שטח שני הבסיסים יחד. (ג) חשבו את שטח הפנים של הגליל.","points":11,"need":3,"bonus":false,"groups":[["dc69ca6dfe6c3062c7178032beba37de56bd10ab4e0094bca83df0f81ab2abbf"],["517ea05b13ab96c62949a6b083cce1f60afb73e12748ab721fa48d2f42e2f453"],["00dd48f83d52c6de1a26460f08765954c3ccb1dfa2ce67a09f2636a7c70718ee","fef8de18340a74009a1b78f090d36b53324df0ca3315773b79c38e4507867c8f"]]},{"id":"o18","text":"הגרף מתאר את המרחק (בק\"מ) של מכונית מהבית מהשעה 8:00 עד שחזרה. (א) כמה ק\"מ עברה המכונית בין 11:00 ל-13:00? (ב) מה הייתה המהירות בדרך חזרה (בין 14:00 ל-17:00)? (ג) מה המרחק הכולל שעברה המכונית?","points":11,"need":3,"bonus":false,"groups":[["147005158d7710ae1574590d0f15b0314cadf9f8b4fd1f0de40e9eb6f3b4c76f"],["c814b1d76a93a9cb88ef2da2784c0434eec5b2411ebb0a6e08fdb737ed3c0536","7e0d42880b4881f2c8658c39b59761e6a05da34fe0a499265b41160b0913edb1"],["508dcd4b5b07b4ca16050c9bfe1883a9052f48edb12dd4a843ddb66efab41c76"]],"fig":"\u003csvg viewBox=\"0 0 360 250\" width=\"360\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" font-size=\"14\" direction=\"ltr\" role=\"img\">\u003cline x1=\"50\" y1=\"28\" x2=\"50\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"50\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">8\u003c/text>\u003cline x1=\"81.8\" y1=\"28\" x2=\"81.8\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"81.8\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">9\u003c/text>\u003cline x1=\"113.6\" y1=\"28\" x2=\"113.6\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"113.6\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">10\u003c/text>\u003cline x1=\"145.3\" y1=\"28\" x2=\"145.3\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"145.3\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">11\u003c/text>\u003cline x1=\"177.1\" y1=\"28\" x2=\"177.1\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"177.1\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">12\u003c/text>\u003cline x1=\"208.9\" y1=\"28\" x2=\"208.9\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"208.9\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">13\u003c/text>\u003cline x1=\"240.7\" y1=\"28\" x2=\"240.7\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"240.7\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">14\u003c/text>\u003cline x1=\"272.4\" y1=\"28\" x2=\"272.4\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"272.4\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">15\u003c/text>\u003cline x1=\"304.2\" y1=\"28\" x2=\"304.2\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"304.2\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">16\u003c/text>\u003cline x1=\"336\" y1=\"28\" x2=\"336\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"336\" y=\"224\" stroke=\"none\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"12\">17\u003c/text>\u003cline x1=\"50\" y1=\"210\" x2=\"336\" y2=\"210\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"210\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">0\u003c/text>\u003cline x1=\"50\" y1=\"179.7\" x2=\"336\" y2=\"179.7\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"179.7\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">60\u003c/text>\u003cline x1=\"50\" y1=\"149.3\" x2=\"336\" y2=\"149.3\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"149.3\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">120\u003c/text>\u003cline x1=\"50\" y1=\"119\" x2=\"336\" y2=\"119\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"119\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">180\u003c/text>\u003cline x1=\"50\" y1=\"88.7\" x2=\"336\" y2=\"88.7\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"88.7\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">240\u003c/text>\u003cline x1=\"50\" y1=\"58.3\" x2=\"336\" y2=\"58.3\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"58.3\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">300\u003c/text>\u003cline x1=\"50\" y1=\"28\" x2=\"336\" y2=\"28\" stroke-width=\"1\" opacity=\".18\"/>\u003ctext x=\"42\" y=\"28\" stroke=\"none\" text-anchor=\"end\" dominant-baseline=\"middle\" font-size=\"12\">360\u003c/text>\u003cline x1=\"50\" y1=\"210\" x2=\"344\" y2=\"210\"/>\u003cline x1=\"50\" y1=\"210\" x2=\"50\" y2=\"16\"/>\u003ctext x=\"190\" y=\"242\" stroke=\"none\" direction=\"rtl\" unicode-bidi=\"embed\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-weight=\"700\">השעה\u003c/text>\u003ctext x=\"100\" y=\"10\" stroke=\"none\" direction=\"rtl\" unicode-bidi=\"embed\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" font-weight=\"700\">המרחק מהבית (ק\"מ)\u003c/text>\u003cpolyline points=\"50,210 113.6,119 145.3,119 208.9,58.3 240.7,58.3 336,210\" stroke-width=\"2.5\" class=\"hl\" stroke-linejoin=\"round\"/>\u003ccircle cx=\"50\" cy=\"210\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003ccircle cx=\"113.6\" cy=\"119\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003ccircle cx=\"145.3\" cy=\"119\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003ccircle cx=\"208.9\" cy=\"58.3\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003ccircle cx=\"240.7\" cy=\"58.3\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003ccircle cx=\"336\" cy=\"210\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\" class=\"hl\"/>\u003c/svg>"},{"id":"o19","text":"בונוס: ממוצע הגבהים של 4 שחקני כדורסל הוא 180 ס\"מ. הצטרף שחקן חמישי, והממוצע של חמשתם עלה ל-182 ס\"מ. (א) מה סכום הגבהים של 4 השחקנים הראשונים? (ב) מה גובה השחקן החמישי?","points":6,"need":2,"bonus":true,"groups":[["c422962d3bf681bdf7c8a21551e619b45d6d88fd1b7fbd62b0c20497dcb4fc14"],["50b9de286f4051530c8d63ece4d8d6671265c5eaba6bbeec2b7634839a19e102"]]}]}]};
+// Practice quiz runtime. Expects a global CFG built by build.mjs.
+// Answers are never in the page: only salted SHA-256 hashes of them.
+const $ = s => document.querySelector(s);
+const enc = new TextEncoder();
+async function h(s){const b=await crypto.subtle.digest("SHA-256",enc.encode(CFG.salt+s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");}
+const LETTERS = "אבגדהוזח";
+const finals = {"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"};
+function norm(w){return w.toLowerCase().replace(/[֑-ׇ]/g,"").replace(/[ךםןףץ]/g,c=>finals[c]);}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+const fmt = n => String(Math.round(n*10)/10);
+
+/* ---------- render ---------- */
+const form = $("#quiz");
+const host = $("#sections");
+let num = 0;
+CFG.sections.forEach(sec => {
+  const h2 = document.createElement("h2");
+  h2.innerHTML = `${esc(sec.title)} <small>(${esc(sec.sub)})</small>`;
+  host.appendChild(h2);
+  const box = document.createElement("div");
+  host.appendChild(box);
+  sec.items.forEach(q => {
+    const d = document.createElement("div"); d.className = "q"; d.dataset.id = q.id;
+    if (sec.type === "mc") {
+      d.innerHTML = `<div class="stem">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>` +
+        q.options.map((o,j)=>`<label class="opt"><input type="radio" name="${q.id}" value="${j}"><span>${LETTERS[j]}. ${esc(o)}</span></label>`).join("") +
+        `<div class="fb"></div>`;
+    } else if (sec.type === "match") {
+      const sel = name => `<select name="${name}"><option value="">— בחרו —</option>${sec.choices.map(p=>`<option>${esc(p)}</option>`).join("")}</select>`;
+      d.innerHTML = `<div class="${sec.quote ? "quote" : "stem"}">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>
+        <div class="qtrow">${sec.labels.map((lab,k)=>`<label>${esc(lab)}${sel(q.id+"_"+k)}</label>`).join("")}</div><div class="fb"></div>`;
+    } else {
+      const label = q.bonus ? "בונוס:" : (++num) + ".";
+      d.innerHTML = `<div class="stem">${label} ${esc(q.text)} <span class="pts">${fmt(q.points)} נק'</span></div><textarea name="${q.id}" placeholder="כתבו כאן את התשובה..."></textarea><div class="fb"></div>`;
+    }
+    if (q.fig) { const f = document.createElement("div"); f.className = "fig"; f.innerHTML = q.fig; d.firstElementChild.after(f); }
+    box.appendChild(d);
+  });
+});
+
+/* ---------- selection highlight + draft save ---------- */
+const KEY = "quiz:" + CFG.id;
+function markSel(){document.querySelectorAll(".opt").forEach(l=>l.classList.toggle("sel",l.querySelector("input").checked));}
+function save(){try{const data={name:$("#name").value};new FormData(form).forEach((v,k)=>data[k]=v);localStorage.setItem(KEY,JSON.stringify(data));}catch(e){}}
+function load(){try{const data=JSON.parse(localStorage.getItem(KEY)||"{}");if(data.name)$("#name").value=data.name;
+  for(const [k,v] of Object.entries(data)){const els=form.elements[k];if(!els)continue;
+    if(els instanceof RadioNodeList){els.forEach(r=>r.checked=(r.value===v));}else els.value=v;}}catch(e){}markSel();}
+form.addEventListener("change",()=>{markSel();save();});
+form.addEventListener("input",save);$("#name").addEventListener("input",save);
+load();
+
+/* ---------- grading ---------- */
+async function wordHashes(text){
+  const out=new Set();
+  const words=norm(text).split(/[^א-תa-z0-9]+/).filter(Boolean);
+  for(const w of words){
+    const vars=new Set([w]);
+    if(w.length>3 && "והבכלמש".includes(w[0])){vars.add(w.slice(1));
+      if(w.length>4 && "הבכלמש".includes(w[1])) vars.add(w.slice(2));}
+    for(const v of vars) for(let k=3;k<=v.length;k++) out.add(v.slice(0,k));
+  }
+  const arr=[...out];const hs=await Promise.all(arr.map(h));return new Set(hs);
+}
+function fb(el,cls,msg){el.className="fb show "+cls;el.textContent=msg;}
+
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const btn=$("#submit");btn.disabled=true;btn.textContent="מחשב...";
+  const scores = CFG.sections.map(()=>0);
+  let bonus=0, bonusMax=0;
+
+  for (const [si, sec] of CFG.sections.entries()) {
+    for (const q of sec.items) {
+      const box=document.querySelector(`.q[data-id="${q.id}"]`);
+      const f=box.querySelector(".fb");
+      if (sec.type === "mc") {
+        const picked=form.elements[q.id].value;
+        let correct=-1;
+        for(let j=0;j<q.options.length;j++) if(await h("mc|"+q.id+"|"+j)===q.h){correct=j;break;}
+        box.querySelectorAll(".opt").forEach((l,j)=>{l.classList.remove("sel");if(j===correct)l.classList.add("right");else if(String(j)===picked)l.classList.add("wrong");});
+        if(picked===String(correct)){scores[si]+=sec.points;fb(f,"ok","נכון! +"+fmt(sec.points));}
+        else fb(f,"bad",(picked===""?"לא נענתה. ":"לא נכון. ")+"התשובה הנכונה: "+LETTERS[correct]);
+      } else if (sec.type === "match") {
+        const per = sec.points / sec.labels.length;
+        let pts=0;const msgs=[];
+        for (const [k,lab] of sec.labels.entries()) {
+          const s=form.elements[q.id+"_"+k];
+          const ok = s.value && (await h("m|"+q.id+"|"+k+"|"+s.value))===q.h[k];
+          s.classList.add(ok?"right":"wrong");
+          if(ok)pts+=per;else{
+            let ans="";for(const p of sec.choices) if((await h("m|"+q.id+"|"+k+"|"+p))===q.h[k]){ans=p;break;}
+            msgs.push(lab.replace(/[?:]\s*$/,"")+": "+ans);
+          }
+        }
+        scores[si]+=pts;
+        fb(f,pts===sec.points?"ok":pts?"mid":"bad",pts===sec.points?"מצוין! +"+fmt(pts):`+${fmt(pts)}. התשובה הנכונה – `+msgs.join(", "));
+      } else {
+        if (q.bonus) bonusMax += q.points;
+        const txt=form.elements[q.id].value.trim();
+        if(!txt){fb(f,"bad","לא נענתה. 0 נק'");continue;}
+        const hs=await wordHashes(txt);
+        let hit=0;for(const g of q.groups) if(g.some(x=>hs.has(x))) hit++;
+        const got=Math.min(hit,q.need);
+        const pts=Math.round(q.points*got/q.need);
+        if(q.bonus)bonus+=pts;else scores[si]+=pts;
+        fb(f,pts===q.points?"ok":pts?"mid":"bad",`זוהו ${got} מתוך ${q.need} רעיונות מרכזיים · ציון משוער: ${pts}/${q.points}`);
+      }
+    }
+  }
+
+  const total=Math.round(scores.reduce((a,b)=>a+b,0));
+  const name=$("#name").value.trim();
+  const r=$("#result");
+  const pct = total / CFG.max;
+  r.innerHTML=`<div>${name?esc(name)+", ":""}הציון שלך:</div>
+    <div class="grade">${total}${bonus?` <span style="font-size:1.4rem">+ ${bonus} בונוס</span>`:""}</div>
+    <table>
+      ${CFG.sections.map((s,i)=>`<tr><td>${esc(s.short)}${s.type==="open"?" (משוער)":""}</td><td>${fmt(scores[i])} / ${fmt(s.max)}</td></tr>`).join("")}
+      ${bonusMax?`<tr><td>בונוס</td><td>${bonus} / ${bonusMax}</td></tr>`:""}
+    </table>
+    <p class="note">${pct>=.9?"כל הכבוד! 🌟":pct>=.75?"יפה מאוד! כדאי לחזור על מה שפספסת.":"כדאי לחזור על דף ההסברים ולנסות שוב."}</p>`;
+  r.classList.add("show");
+  form.querySelectorAll("input,select,textarea").forEach(x=>x.disabled=true);
+  btn.textContent="הוגש";
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+$("#reset").addEventListener("click",()=>{
+  try{localStorage.removeItem(KEY);}catch(e){}
+  HTMLFormElement.prototype.reset.call(form);
+  form.querySelectorAll("input,select,textarea").forEach(x=>{x.disabled=false;x.classList.remove("right","wrong");});
+  document.querySelectorAll(".opt").forEach(l=>l.classList.remove("right","wrong","sel"));
+  document.querySelectorAll(".fb").forEach(f=>f.className="fb");
+  $("#result").className="";$("#result").innerHTML="";
+  const b=$("#submit");b.disabled=false;b.textContent="הגשה וחישוב ציון";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>

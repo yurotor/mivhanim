@@ -199,6 +199,11 @@
 .doc label.opt.right { border-color: var(--good); background: var(--good-bg); color: var(--good); }
 .doc label.opt.wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); }
 .doc .q .quote { font-size: 1.12em; margin-bottom: 10px; }
+/* optional figures (inline SVG) in study sections, mini-quizzes, quiz questions and answers */
+.doc .fig { margin: 10px auto 12px; text-align: center; max-width: 100%; overflow-x: auto; }
+.doc .fig svg { max-width: 100%; height: auto; color: var(--ink); font-family: inherit; }
+.doc .fig svg text { fill: currentColor; }
+.doc .fig .hl { color: var(--subj); }
 .doc .qtrow { display: flex; gap: 12px; flex-wrap: wrap; }
 .doc .qtrow label { display: flex; flex-direction: column; font-size: 14px; color: var(--ink-3); gap: 4px; flex: 1; min-width: 180px; }
 .doc select.right { border-color: var(--good); background: var(--good-bg); }
