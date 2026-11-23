@@ -36,7 +36,7 @@ window.EVENTS = [
   { id: "2026-11-18-english",    date: "2026-11-18", type: "quiz",  subject: "english",    title: "בוחן שכבתי באנגלית – Unseen",       hours: "שעה 4",    hasContent: true },
   { id: "2026-11-22-lashon",     date: "2026-11-22", type: "exam",  subject: "lashon",     title: "מבחן שכבתי בלשון",                  hours: "שעות 3+4", hasContent: true },
   { id: "2026-11-26-math",       date: "2026-11-26", type: "exam",  subject: "math",       title: "מבחן שכבתי במתמטיקה",               hours: "שעות 3+4", hasContent: true },
-  { id: "2026-11-30-science",    date: "2026-11-30", type: "exam",  subject: "science",    title: "מבחן שכבתי במדעים",                 hours: "שעות 3+4", hasContent: false },
+  { id: "2026-11-30-science",    date: "2026-11-30", type: "exam",  subject: "science",    title: "מבחן שכבתי במדעים",                 hours: "שעות 3+4", hasContent: true },
   { id: "2026-12-01-parents",    date: "2026-12-01", type: "parents",                      title: "יום הורים – רבעון 1" },
   { id: "2026-12-02-moed-b",     date: "2026-12-02", type: "makeup",                       title: "מועד ב'",                            hours: "שעות 7+8", subjects: ["english", "literature", "arabic", "tanach", "lashon", "science", "math", "world"] },
   { id: "2026-12-03-world",      date: "2026-12-03", type: "quiz",  subject: "world",      title: "בוחן שכבתי מגלים עולם",             hours: "שעה 2",    hasContent: false },
