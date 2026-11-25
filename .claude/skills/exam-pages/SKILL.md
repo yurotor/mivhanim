@@ -28,6 +28,8 @@ You write the **content** as a JSON spec; `build.mjs` does everything mechanical
 
 6. **Check it** – serve the repo (`python3 -m http.server`) and open `exam.html?id=<id>`, the study page, and the quiz. Submit each quiz version once with good answers and once blank to see grading; unlock answers with the password and switch between the version tabs.
 
+   **Then proofread every question as a student would** (quiz items *and* study self-checks): read the stem alone, before the options, and confirm it is a complete, grammatical question that says what is being compared/asked. Watch for stems that lean on the options without saying so (e.g. "באיזו צנצנת…" when only one jar was described – write "באיזו מהצנצנות הבאות…"), sentence fragments, and wording copied from a worksheet whose picture is missing. For figure questions, render the page and check the figure's labels match the question and the keyed answer.
+
 7. Report what was generated (section/question counts). Don't commit unless asked.
 
 ## Content guidance (Hebrew, for 8th graders)

@@ -28,6 +28,10 @@ if (!password) die("missing --password (or EXAM_PASSWORD)");
 if (!fs.existsSync(path.join(root, "data.js"))) die(`no data.js in ${root} — pass --root <site root>`);
 
 const spec = JSON.parse(fs.readFileSync(specPath, "utf8"));
+// The pages already label bonus questions "בונוס:" – drop a duplicate prefix written into the question text.
+for (const qz of spec.quizzes || [spec.quiz].filter(Boolean))
+  for (const sec of qz.sections || [])
+    for (const q of sec.questions || []) if (q.bonus && typeof q.q === "string") q.q = q.q.replace(/^\s*בונוס\s*:\s*/, "");
 const errors = [];
 const need = (cond, msg) => { if (!cond) errors.push(msg); };
 
