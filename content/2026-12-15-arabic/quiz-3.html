@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בוחן (גרסה ג) – ערבית</title>
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../content.css">
+</head>
+<body class="doc" style="--subj:#0891b2">
+<main class="wrap">
+<a class="back" href="../../exam.html?id=2026-12-15-arabic">→ חזרה למבחן בערבית</a>
+<section class="hero">
+  <span class="tag">ערבית · בוחן תרגול</span>
+  <h1>בוחן אוצר מילים – המלך החכם (גרסה ג) – גרסה ג</h1>
+  <div class="hero-facts"><span>אוצר מילים – &quot;המלך החכם&quot; (16 מילים)</span><span>100 נקודות + 5 בונוס</span></div>
+  <div class="namebox"><label for="name">שם:</label><input type="text" id="name" autocomplete="off"></div>
+</section>
+<nav class="subnav" aria-label="חומרי המבחן"><a href="study.html">📖 עזר ללמידה</a><a href="quiz-1.html" aria-current="page">✏️ בוחן</a><a href="answers.html#v3">✅ תשובות</a></nav>
+<nav class="vernav" aria-label="גרסאות הבוחן"><a href="quiz-1.html" data-v="1">גרסה א</a><a href="quiz-2.html" data-v="2">גרסה ב</a><a href="quiz-3.html" aria-current="page" data-v="3">גרסה ג</a></nav>
+
+<div id="result" aria-live="polite"></div>
+
+<form id="quiz" autocomplete="off">
+<div id="sections"></div>
+
+<div class="actions">
+  <button type="submit" id="submit">הגשה וחישוב ציון</button>
+  <button type="button" id="reset">התחלה מחדש</button>
+</div>
+<p class="note">בשאלות הפתוחות הציון מחושב אוטומטית לפי הרעיונות המרכזיים שמופיעים בתשובה, ולכן הוא משוער. כדאי שמבוגר יעבור על התשובות מול דף התשובות.</p>
+</form>
+</main>
+<script>
+const CFG = {"id":"2026-12-15-arabic:v3","salt":"2026-12-15-arabic|v3|","max":100,"sections":[{"type":"mc","title":"חלק א: שאלות אמריקאיות","short":"חלק א – אמריקאיות","points":5,"max":40,"sub":"5 נק' לכל שאלה – 40 נק'","items":[{"id":"q1","text":"מה פירוש המילה رَمَت (רַמַת)?","options":["שתה","מסיבה","ערך (למשל מסיבה)","זרקה"],"h":"9d5565138fe01a8b1f4c2a84924c8185dc3a48b293ddd162dbb368b05a6eab8c"},{"id":"q2","text":"מה פירוש המילה أَقام (אַקַאם)?","options":["ערך (למשל מסיבה)","משוגע","רעל","נקודות (טיפות)"],"h":"96e955580dbfe95a319bf6798bd38b0b5f02eb7a46777f1e0fb4a2e6bf7d2cf2"},{"id":"q3","text":"מה פירוש המילה شَرِبَ (שַרִבַּ)?","options":["הגיעה","שתה","מכשפה","קדומה / עתיקה"],"h":"1782c9736367fecd9977d37a59b4a4e47ca0957e24c22dcf5624f484f9d7bbe6"},{"id":"q4","text":"המלך בסיפור מתואר במילה حَكيم (חַכִּים). מה פירוש המילה?","options":["משוגע","תושבים","מכשפה","חכם"],"h":"f3bfdca466cd6c6f2e92ebf608b2076918c036b98e167c0a218064a7a97c2775"},{"id":"q5","text":"איך אומרים בערבית \"עיר\"?","options":["مَلِك (מַלִכּ)","مَدينة (מַדִינֶה)","لَيلة (לַילֶה)","سُمّ (סֻם)"],"h":"637f1690ca8e4e5198fb955ee4a0ade9afb0a00d43c68c76a381fe70a5850d21"},{"id":"q6","text":"איך אומרים בערבית \"מסיבה\"?","options":["حَكيم (חַכִּים)","أَقام (אַקַאם)","لَيلة (לַילֶה)","حَفلة (חַפְלֶה)"],"h":"886c461903a0ff1438f50c8565fd365904452276c8eebb893aae5072a2785587"},{"id":"q7","text":"איך אומרים בערבית \"נקודות / טיפות\"?","options":["سُمّ (סֻם)","رَمَت (רַמַת)","حَكيم (חַכִּים)","نُقَط (נֻקַט)"],"h":"246c565eb8806848b2796e5a45d41790c558d45b21cd4e254b4a933c06878d6d"},{"id":"q8","text":"איך אומרים בערבית \"עתיקה\"?","options":["قَديمة (קַדִימֶה)","أَقام (אַקַאם)","وَصَلَت (וַצַלַת)","مَلِك (מַלִכּ)"],"h":"c57e3be42ac3821759ffa78a938e083f9127529b2140bd31f1fc805d4a93c79f"}]},{"type":"match","title":"חלק ב: התאימו לכל מילה בערבית את הפירוש שלה","short":"חלק ב – התאמה","points":4,"max":16,"quote":false,"labels":["הפירוש בעברית:"],"choices":["באר מים","הגיעה","לילה","משוגע","עיר","ערך (למשל מסיבה)","רעל","תושבים"],"sub":"4 נק' לכל פריט – 16 נק'","items":[{"id":"m9","text":"وَصَلَت (וַצַלַת)","h":["dc082506220f2fcd357abe9c88a84d8245dae05288ccaf8651a425fae28b50ec"]},{"id":"m10","text":"سُكّان (סֻכַּאן)","h":["140dbcb1146f7f97238498f1d830958b3068e863d1d8962066602b5fd8583012"]},{"id":"m11","text":"سُمّ (סֻם)","h":["90c900d474d4e68f6e7f1297616fee6a3f378a86d6b02fa8eefff076b0bb81c3"]},{"id":"m12","text":"لَيلة (לַילֶה)","h":["842c3d785793624ec55fc6d455c328bab9cd04c8664f86f98e2a28a00fff7c3a"]}]},{"type":"open","title":"חלק ג: תרגום ושאלות פתוחות","short":"חלק ג – פתוחות","max":44,"sub":"44 נק' + 5 בונוס","items":[{"id":"o13","text":"תרגמו לעברית: مَلِك (מַלִכּ) ، ساحِرة (סָאחִרַה)","points":8,"need":2,"bonus":false,"groups":[["e9931d3bdf2a528858837ad8864e371f4f65fe54d9e7cb5c2f1f85f04bb24367"],["1dd6a5ddc3676b11c9948b5ce762ff511c55ecfb1403021b528efc96b0c01b76","f473e90aaf7fbbbecad58293bdde2eb8f5be9a5d9c4cfbfa608659f0d8ff2d7f"]]},{"id":"o14","text":"תרגמו לעברית: شَرِبَ (שַרִבַּ) ، حَكيم (חַכִּים)","points":8,"need":2,"bonus":false,"groups":[["8cbdb26b1917e87f21ec12ce893cb75c9c620177964876d01d3888939405ead7","67d85e28ca9211fad0bedb55f4d36e36d2ab8ff7188d90979e93fc94a28227a5"],["84cc50a155bd7ca741b390a46e1727d0e719a1e585e059b9bc138c9992b17b3a","7e3f2ba066c29828fbf48a592b6f35a8f04ebf8cf1e67ccaabb380a61354c068"]]},{"id":"o15","text":"תרגמו לעברית: نُقَط ، بِئر ماء (נֻקַט ، בִּיר מַאא)","points":8,"need":2,"bonus":false,"groups":[["95e3392871ca59a577eed7fa0a0112b768f0ff4a1c5637f1e4a86d3eb03733fb","729534cb0a54e5ed0a22328e7d02b29dcc330f4e39aa14dfb638ba744fbf2c1c"],["f9ca8c0a7bbe23bb6f58ad81d2b21a0666296f14812e7441783ca3cc31e59099"]]},{"id":"o16","text":"תרגמו לעברית: مَجنون (מַג'נוּן) ، أَقام (אַקַאם) ، حَفلة (חַפְלֶה)","points":10,"need":3,"bonus":false,"groups":[["3863d6ed325c9976f430418bdee3cce360a348fde982d3b6a12ffa179a6099d2","daa2c4176f6af54254c0e47c5eccb1699b05316c95b620e23eb8b2978000e385","75cbec320f972b47b32be17bbbceca42a3bccdcfd57b842f787b77f476d26de9","afda5727ce08a9de8142a5983dc4763deb79be8e3c987556a24ae60a93253ac6"],["f44402f9b6781798ef559da47ff3ac96145a4cd049012711152195dadd3b6c13","24f080aff5c421cf001f39aad4e95b5f41498cc9a94fa40c60f8c0339a5e85ba","ed75a540fb29f56801da394b7a50efb63c91e0b8e547d8c69efae66d7a625751"],["f7a23d56520af1ebcf351eaf6edce94999148c648d6d72b75bb436479247b415","393381c9a198b7addd150af508abd6f4b856f21cb916f363e806a6796a7b4e4a"]]},{"id":"o17","text":"תרגמו לעברית את שני הפעלים وَصَلَت (וַצַלַת) ו־رَمَت (רַמַת), וכתבו: מי עשה את הפעולה – זכר או נקבה?","points":10,"need":3,"bonus":false,"groups":[["317d1fcb1c3d1df01c03ee7cdf8c9107120ffe100edb9d887b6081c9d020fa34","e4f3d009f6b53d834e1ce6126bf7388761fb68873ce399f2e73f0e99f99b2687","5a9e60b07bfb21200f1724bf020ab8215bb4c0c6cafc6ebe744edd2063fe4993"],["c1eebf2c7346716d64ef7e901225fd7976f994c2b69e753d72cff60a51cfe215","f708ce079771d6f5c73a9abd2851bf8be4bbf9ac272e73caf0c2932868744918"],["2094767a0c9558ee46b6269079449a6d11182f3007b000b019a90a70b84524e1","d4971c3e059a8aad8bce2ba72cfdc144714d6fe7e15c9a17555985071bd67f3f","4ced596c9cef804767ac8f28eb0adc11041f10e856237eba36aecf24698f83b4"]]},{"id":"o18","text":"תרגמו לעברית: مَدينة (מַדִינֶה) ، سُكّان (סֻכַּאן)","points":5,"need":2,"bonus":true,"groups":[["cf055758766c045403d7e361486e9c8090155251ad1ac1f92ea628f86b410dba","7d7f3666e5c4847b936c3be7ad9e1bc955e81d53a4da448c80b21a4f445097e8"],["43af031426f3929d11b38100fc3a4520e8967a5e44108f3cc221f8faca17db07","9f551fd1bcd9311d5947ab88884bb6cb2fb3c45015f83ef04a2e80dbaba8f627"]]}]}]};
+// Practice quiz runtime. Expects a global CFG built by build.mjs.
+// Answers are never in the page: only salted SHA-256 hashes of them.
+const $ = s => document.querySelector(s);
+const enc = new TextEncoder();
+async function h(s){const b=await crypto.subtle.digest("SHA-256",enc.encode(CFG.salt+s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");}
+const LETTERS = "אבגדהוזח";
+const finals = {"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"};
+function norm(w){return w.toLowerCase().replace(/[֑-ׇ]/g,"").replace(/[ךםןףץ]/g,c=>finals[c]);}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+const fmt = n => String(Math.round(n*10)/10);
+
+/* ---------- render ---------- */
+const form = $("#quiz");
+const host = $("#sections");
+let num = 0;
+CFG.sections.forEach(sec => {
+  const h2 = document.createElement("h2");
+  h2.innerHTML = `${esc(sec.title)} <small>(${esc(sec.sub)})</small>`;
+  host.appendChild(h2);
+  const box = document.createElement("div");
+  host.appendChild(box);
+  sec.items.forEach(q => {
+    const d = document.createElement("div"); d.className = "q"; d.dataset.id = q.id;
+    if (sec.type === "mc") {
+      d.innerHTML = `<div class="stem">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>` +
+        q.options.map((o,j)=>`<label class="opt"><input type="radio" name="${q.id}" value="${j}"><span>${LETTERS[j]}. ${esc(o)}</span></label>`).join("") +
+        `<div class="fb"></div>`;
+    } else if (sec.type === "match") {
+      const sel = name => `<select name="${name}"><option value="">— בחרו —</option>${sec.choices.map(p=>`<option>${esc(p)}</option>`).join("")}</select>`;
+      d.innerHTML = `<div class="${sec.quote ? "quote" : "stem"}">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>
+        <div class="qtrow">${sec.labels.map((lab,k)=>`<label>${esc(lab)}${sel(q.id+"_"+k)}</label>`).join("")}</div><div class="fb"></div>`;
+    } else {
+      const label = q.bonus ? "בונוס:" : (++num) + ".";
+      d.innerHTML = `<div class="stem">${label} ${esc(q.text)} <span class="pts">${fmt(q.points)} נק'</span></div><textarea name="${q.id}" placeholder="כתבו כאן את התשובה..."></textarea><div class="fb"></div>`;
+    }
+    if (q.fig) { const f = document.createElement("div"); f.className = "fig"; f.innerHTML = q.fig; d.firstElementChild.after(f); }
+    box.appendChild(d);
+  });
+});
+
+/* ---------- selection highlight + draft save ---------- */
+const KEY = "quiz:" + CFG.id;
+function markSel(){document.querySelectorAll(".opt").forEach(l=>l.classList.toggle("sel",l.querySelector("input").checked));}
+function save(){try{const data={name:$("#name").value};new FormData(form).forEach((v,k)=>data[k]=v);localStorage.setItem(KEY,JSON.stringify(data));}catch(e){}}
+function load(){try{const data=JSON.parse(localStorage.getItem(KEY)||"{}");if(data.name)$("#name").value=data.name;
+  for(const [k,v] of Object.entries(data)){const els=form.elements[k];if(!els)continue;
+    if(els instanceof RadioNodeList){els.forEach(r=>r.checked=(r.value===v));}else els.value=v;}}catch(e){}markSel();}
+form.addEventListener("change",()=>{markSel();save();});
+form.addEventListener("input",save);$("#name").addEventListener("input",save);
+load();
+
+/* ---------- grading ---------- */
+async function wordHashes(text){
+  const out=new Set();
+  const words=norm(text).split(/[^א-תa-z0-9]+/).filter(Boolean);
+  for(const w of words){
+    const vars=new Set([w]);
+    if(w.length>3 && "והבכלמש".includes(w[0])){vars.add(w.slice(1));
+      if(w.length>4 && "הבכלמש".includes(w[1])) vars.add(w.slice(2));}
+    for(const v of vars) for(let k=3;k<=v.length;k++) out.add(v.slice(0,k));
+  }
+  const arr=[...out];const hs=await Promise.all(arr.map(h));return new Set(hs);
+}
+function fb(el,cls,msg){el.className="fb show "+cls;el.textContent=msg;}
+
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const btn=$("#submit");btn.disabled=true;btn.textContent="מחשב...";
+  const scores = CFG.sections.map(()=>0);
+  let bonus=0, bonusMax=0;
+
+  for (const [si, sec] of CFG.sections.entries()) {
+    for (const q of sec.items) {
+      const box=document.querySelector(`.q[data-id="${q.id}"]`);
+      const f=box.querySelector(".fb");
+      if (sec.type === "mc") {
+        const picked=form.elements[q.id].value;
+        let correct=-1;
+        for(let j=0;j<q.options.length;j++) if(await h("mc|"+q.id+"|"+j)===q.h){correct=j;break;}
+        box.querySelectorAll(".opt").forEach((l,j)=>{l.classList.remove("sel");if(j===correct)l.classList.add("right");else if(String(j)===picked)l.classList.add("wrong");});
+        if(picked===String(correct)){scores[si]+=sec.points;fb(f,"ok","נכון! +"+fmt(sec.points));}
+        else fb(f,"bad",(picked===""?"לא נענתה. ":"לא נכון. ")+"התשובה הנכונה: "+LETTERS[correct]);
+      } else if (sec.type === "match") {
+        const per = sec.points / sec.labels.length;
+        let pts=0;const msgs=[];
+        for (const [k,lab] of sec.labels.entries()) {
+          const s=form.elements[q.id+"_"+k];
+          const ok = s.value && (await h("m|"+q.id+"|"+k+"|"+s.value))===q.h[k];
+          s.classList.add(ok?"right":"wrong");
+          if(ok)pts+=per;else{
+            let ans="";for(const p of sec.choices) if((await h("m|"+q.id+"|"+k+"|"+p))===q.h[k]){ans=p;break;}
+            msgs.push(lab.replace(/[?:]\s*$/,"")+": "+ans);
+          }
+        }
+        scores[si]+=pts;
+        fb(f,pts===sec.points?"ok":pts?"mid":"bad",pts===sec.points?"מצוין! +"+fmt(pts):`+${fmt(pts)}. התשובה הנכונה – `+msgs.join(", "));
+      } else {
+        if (q.bonus) bonusMax += q.points;
+        const txt=form.elements[q.id].value.trim();
+        if(!txt){fb(f,"bad","לא נענתה. 0 נק'");continue;}
+        const hs=await wordHashes(txt);
+        let hit=0;for(const g of q.groups) if(g.some(x=>hs.has(x))) hit++;
+        const got=Math.min(hit,q.need);
+        const pts=Math.round(q.points*got/q.need);
+        if(q.bonus)bonus+=pts;else scores[si]+=pts;
+        fb(f,pts===q.points?"ok":pts?"mid":"bad",`זוהו ${got} מתוך ${q.need} רעיונות מרכזיים · ציון משוער: ${pts}/${q.points}`);
+      }
+    }
+  }
+
+  const total=Math.round(scores.reduce((a,b)=>a+b,0));
+  const name=$("#name").value.trim();
+  const r=$("#result");
+  const pct = total / CFG.max;
+  r.innerHTML=`<div>${name?esc(name)+", ":""}הציון שלך:</div>
+    <div class="grade">${total}${bonus?` <span style="font-size:1.4rem">+ ${bonus} בונוס</span>`:""}</div>
+    <table>
+      ${CFG.sections.map((s,i)=>`<tr><td>${esc(s.short)}${s.type==="open"?" (משוער)":""}</td><td>${fmt(scores[i])} / ${fmt(s.max)}</td></tr>`).join("")}
+      ${bonusMax?`<tr><td>בונוס</td><td>${bonus} / ${bonusMax}</td></tr>`:""}
+    </table>
+    <p class="note">${pct>=.9?"כל הכבוד! 🌟":pct>=.75?"יפה מאוד! כדאי לחזור על מה שפספסת.":"כדאי לחזור על דף ההסברים ולנסות שוב."}</p>`;
+  r.classList.add("show");
+  form.querySelectorAll("input,select,textarea").forEach(x=>x.disabled=true);
+  btn.textContent="הוגש";
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+$("#reset").addEventListener("click",()=>{
+  try{localStorage.removeItem(KEY);}catch(e){}
+  HTMLFormElement.prototype.reset.call(form);
+  form.querySelectorAll("input,select,textarea").forEach(x=>{x.disabled=false;x.classList.remove("right","wrong");});
+  document.querySelectorAll(".opt").forEach(l=>l.classList.remove("right","wrong","sel"));
+  document.querySelectorAll(".fb").forEach(f=>f.className="fb");
+  $("#result").className="";$("#result").innerHTML="";
+  const b=$("#submit");b.disabled=false;b.textContent="הגשה וחישוב ציון";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>
