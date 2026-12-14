@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בוחן (גרסה ב) – ספרות</title>
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../content.css">
+</head>
+<body class="doc" style="--subj:#b45309">
+<main class="wrap">
+<a class="back" href="../../exam.html?id=2026-12-17-literature">→ חזרה למבחן בספרות</a>
+<section class="hero">
+  <span class="tag">ספרות · בוחן תרגול</span>
+  <h1>בוחן בספרות – גרסה ב</h1>
+  <div class="hero-facts"><span>מאפייני הסיפור הקצר (מבנה, פואנטה, מוטיב, סוגי מספרים) ו&quot;ברנש מסוכן מאוד&quot; – דאמון ראניון</span><span>100 נקודות + 6 בונוס</span></div>
+  <div class="namebox"><label for="name">שם:</label><input type="text" id="name" autocomplete="off"></div>
+</section>
+<nav class="subnav" aria-label="חומרי המבחן"><a href="study.html">📖 עזר ללמידה</a><a href="quiz-1.html" aria-current="page">✏️ בוחן</a><a href="answers.html#v2">✅ תשובות</a></nav>
+<nav class="vernav" aria-label="גרסאות הבוחן"><a href="quiz-1.html" data-v="1">גרסה א</a><a href="quiz-2.html" aria-current="page" data-v="2">גרסה ב</a><a href="quiz-3.html" data-v="3">גרסה ג</a></nav>
+
+<div id="result" aria-live="polite"></div>
+
+<form id="quiz" autocomplete="off">
+<div id="sections"></div>
+
+<div class="actions">
+  <button type="submit" id="submit">הגשה וחישוב ציון</button>
+  <button type="button" id="reset">התחלה מחדש</button>
+</div>
+<p class="note">בשאלות הפתוחות הציון מחושב אוטומטית לפי הרעיונות המרכזיים שמופיעים בתשובה, ולכן הוא משוער. כדאי שמבוגר יעבור על התשובות מול דף התשובות.</p>
+</form>
+</main>
+<script>
+const CFG = {"id":"2026-12-17-literature:v2","salt":"2026-12-17-literature|v2|","max":100,"sections":[{"type":"mc","title":"חלק א: שאלות אמריקאיות","short":"חלק א – אמריקאיות","points":5,"max":40,"sub":"5 נק' לכל שאלה – 40 נק'","items":[{"id":"q1","text":"באיזו לשון כתוב סיפור קצר?","options":["בפרוזה – לשון רגילה, לא חרוזה","בחרוזים","כמחזה עם הוראות במה","כרשימת עובדות"],"h":"07d3c99351ddb574c86af6aaa14a76237988228b407d224ab0f7da06baf533f6"},{"id":"q2","text":"מהו הסדר הנכון של שלבי העלילה?","options":["שיא, סיבוך, אקספוזיציה, סיום, מפנה","אקספוזיציה, סיבוך, שיא, מפנה, סיום","סיום, מפנה, שיא, סיבוך, אקספוזיציה","סיבוך, אקספוזיציה, סיום, שיא, מפנה"],"h":"2926335cbec7efa8d9bd950e94782ee233f5decba2e93cfa11ae94a65ab080b8"},{"id":"q3","text":"למה פואנטה מזמינה \"קריאה שנייה\" של הסיפור?","options":["כי הסיפור משעמם","כי לא מבינים את המילים","כי אחרי ההפתעה מבינים אחרת פרטים מתחילת הסיפור","כי אין לסיפור סוף"],"h":"1fcc9130c54067f0c7cdff4665109958c9928b952c60a065a9696254a1d06ab1"},{"id":"q4","text":"מה ההבדל בין מוטיב לבין נושא (רעיון) של סיפור?","options":["אין הבדל","מוטיב הוא המסר, ונושא הוא פרט","מוטיב הוא תמיד שם של דמות","מוטיב הוא פרט שחוזר, ונושא הוא המסר הכללי"],"h":"df0d4e51c9324a6ab2efed91dfc3135bb32387aef1f6322baee1ed8891acd7ce"},{"id":"q5","text":"הגיבור מספר על עצמו: \"אני פחדתי מאוד ורצתי\". איזה מספר זה?","options":["מספר גוף ראשון – גיבור","מספר יודע-כל","מספר עד","מספר מוגבל בגוף שלישי"],"h":"231a33134fff8215d6046568c22f607acb2416d92b672b7efbc21695d50317d9"},{"id":"q6","text":"איזה פרט במראה של הזר מוזכר שוב ושוב בסיפור?","options":["כובע אדום","צלקת על פניו","רגל צולעת","משקפיים"],"h":"e2bbe4cef63b676ba555c1881bbafd401e159fb20e3c321058e51e626e807c13"},{"id":"q7","text":"מה קורה לשמועות על הזר בסוף הסיפור?","options":["הן נעלמות","כולם מודים שטעו ומתנצלים","הן מתהפכות: אומרים שהוא פחדן","הן נשארות כמו שהיו"],"h":"b290fde4a41b935c3a185a8aa45d6207a0a6fde22b87f89b1de996666fc786f3"},{"id":"q8","text":"מהי \"דעה קדומה\"?","options":["דעה של אנשים זקנים","עובדה מוכחת","דעה שנאמרת בתחילת סיפור","שיפוט של אדם לפני שמכירים אותו"],"h":"c0f19ddf1175b4d75c3857aa377621b3853d922284f7fec765a654be39b35ba3"}]},{"type":"match","title":"חלק ב: באיזה שלב בעלילה? (ואיזה מושג?)","short":"חלק ב – התאמה","points":4,"max":16,"quote":false,"labels":["המושג המתאים:"],"choices":["אקספוזיציה","סיבוך","שיא","מפנה","סיום","פואנטה","מוטיב","מספר יודע-כל","מספר עד","מספר גוף ראשון – גיבור","דעה קדומה","סטריאוטיפ"],"sub":"4 נק' לכל פריט – 16 נק'","items":[{"id":"m9","text":"זר עם צלקת מגיע לעיירה במערב הפרוע ושותק","h":["eb43b1c9dd59f4c3be1bbd716fe4332f3093cc387bad38d97e1e177221a139de"]},{"id":"m10","text":"שמועות מתפשטות בעיירה וכולם מתחילים לפחד מהזר","h":["2e8c67881d64e5efac6f84c262b9ca6b7d381dc036e0b8f5cbfd9e0f3ec89230"]},{"id":"m11","text":"הזר \"המסוכן\" בורח, וזה הופך את כל מה שחשבנו עליו","h":["a1e9445ea915f1447cca53447823e0f3509966093616bf99f3247d640c12f889"]},{"id":"m12","text":"\"מי שיש לו צלקת – בטח אלים\"","h":["09a7200ccc89aeb38068b4d35ed752eab27f1d188676fad42ae1184219a2c566"]}]},{"type":"open","title":"חלק ג: שאלות פתוחות","short":"חלק ג – פתוחות","max":44,"sub":"44 נק' + 6 בונוס","items":[{"id":"o13","text":"מנו את חמשת שלבי מבנה העלילה, לפי הסדר.","points":8,"need":4,"bonus":false,"groups":[["759583faa437864361ec282f29b5785da97d6d455cc64cf9da50331a5831008f","157bb42d5080a1394652a331207a3887359e88896e08e62187897266de610608","40446b89d13c9079f21bfb6615aba39cbb019d03db34acf8224604a9acd5783d"],["c6c503d62f861861446b460d3a47f540e1d6e22f2dafceff115aa42ad776c5e8","77b08c9d1ac8e09ecb2cc51aa874983f797b25f224a81a92de1fcbd9d72d5dea","bdd5e3028886119a58ee755e8a5f7968bb41c5465c7934c9c15bbe8debe91b47"],["79a18057a5d42acab42369b360a38b349e7dbeb2525eacd8a64efc7dd73398a3","6ac2e9b83cc6a4836c398a84391d783c95dafbf3824e2b6b8bb0697ab4e6de04"],["ca99a86941195d26f3d9dae00dad9e9b705a738f0cdc59c4d2ff780e2dea72ca","1ba3cf18d4bb8c760255ad8314d2cb647d050d82fcb054a92bfa1cee2821a8a0"],["4dc37edca32235be6d1fd7233072340531effdd1b3303452bce7b1d62dbe4fcb","f101faef35610dac791c0d9b987eb9df834f83bc9fa69687796a88bc87291715","e226f5aa585acbcf938b9385b10e3de97228ede8200b9a6706f85bc80c647853"]]},{"id":"o14","text":"מה מוצג באקספוזיציה? הדגימו מתוך \"ברנש מסוכן מאוד\".","points":8,"need":3,"bonus":false,"groups":[["f817103d337852dd80d0fbd633365c6e3377aa25255e5982b08b724509a77435","ee2d34f6f2061235981b84fba40275170d19f2893791a7e1ae598cd827678255"],["9456d4253740830685a013453e9d5fa9f135af0b91b1e9691149f199e76c52e2","fb8b11c3c1202af9bf6d2ecad4f5493650e7db2b4e08eae7512a7dd3b2c7033b","90f97bf566e909b29739605be3229b6ab3f9644e5b084307a867ab8dfccad9fa","7217ed783cc14fefa2db81659d5374d1b993b2c29d34db494782a5553692ce10"],["d09e9f07733820eac31900c8b633a73be00ddb82176067b3b77aa0857ec821ac","3e4173a453d1cf523de0d4e9c2df656f14ef7636901c33dd9cfc86e38df5996a","f13b45c8da50dbab3c722c5756bdeab3e446279b21f3b8bc20a2ebb28e457c6d"]]},{"id":"o15","text":"מדוע פחדו אנשי העיירה מהזר? פרטו לפחות שלוש סיבות מהסיפור.","points":10,"need":3,"bonus":false,"groups":[["f13b45c8da50dbab3c722c5756bdeab3e446279b21f3b8bc20a2ebb28e457c6d"],["862c758bfd9c725c1251dc6cc3a460844edff8badc2c2cf2a964016732055081","8ad8e2053a65f9485c5e982ae57b9cec0d72c6cd193ae643a94dd48813961524","57b6790d625e8195964ef000b7d24d462b855ff4c5b8b4b9892e4f058d70019c","64397491bc66be740f761744f68fe76ac40f1955c40b433f7d3277182cb295ba","403e1bde0c36193a3d874a0f64779c4527522d49cafc814637eca40e4f5ecce8"],["0ec818e120be362e2fadb3edb4006a9ee236a308e8886e51e546ddbbd83770cd","885f39d67a3229921c91e9255a4ad70aaf02c565c9b57e2a4178d5737a584cb6","5f516fb171df75a678232c4b3a25b781a429e7ed645c76eece9a3c92e1d7d33c","d88cac63eb7a9444c8082fd4752824b9c052b60c1c42b8c1ee424f314d5b42a1"],["db7cf51d8c8498973d6cc4dd08485e965f67d94816b57628365b38eb109a2787","d8ec06d9aa781ebdc21be40a8be7985a7f441da6c2f4220c00a9ae156f3c8f8f","699e53eb8b5aaa01f1ec037707262729f8c0e1ffadd85a9d26ec3a120dd26e6b","416134e3859b5b3841cd6d97ecc811b2d444a0fc0b5ad9c6b9a3c175889ce585","6912a5c851b2d9968fb9ac21ee77c2e4d384abc64ead102c15c37e3135958bfe"]]},{"id":"o16","text":"הסבירו למה שם הסיפור, \"ברנש מסוכן מאוד\", הוא אירוני.","points":8,"need":2,"bonus":false,"groups":[["f2a8c6aa53dbcb68329328ec877febbb5f9e04cf2f961a029f5d428d5b833334","fa07af5035c3c06caa690d868a4870ab150536056ddbfbec2d5ec32ac15cf5a4","096aba2ecee474a6d4c8832dc828fbec6d391d8d94d9d75ba7e18fe742c4319c"],["aa4a62acebcd6d91e4026fb838255eac4a19d357499099f121f57e96f3a9657b","cf072ceee6c030dc7145825418d81aee72ef44afb0634f4fd6ab1d6624c58797","1675e63f7c8b3bda0f8f4857a40b27a4a1cec69427cd72b9d400112fad0ce12c","42ca242b840a758c766dbe7378b6ef74723eb296af8dfcf8d810cb50a4dca2af","4e9f415d420ff6c2c4fed8af8a7c2746ebb55de9b1844dbafe0d361664a3d1c0","b05a5aab2262c35c7ce82440b6460df9914d2ee0f2e46b30318e490ddb0a348e","939d6e343d58fce36cc3b7ecc08a9ab9c8bb3e95146ec6651ded277b5858ce90"]]},{"id":"o17","text":"מהו סטריאוטיפ? הסבירו כיצד הסיפור מראה את הסכנה שבסטריאוטיפ.","points":10,"need":3,"bonus":false,"groups":[["41e6036b06e133cf908277e9772b9a290bbf66fd1b0a726e9d25e3e8c461db2c","33d050ba78eada233dafad4d0b0de05ae7b4bf7d88e03deaf7e798fa32ab7624","7c3a67db5a48ed7ed4e586e4720f8dc287fa3d26421effce00843326ef3322a0","8ad8e2053a65f9485c5e982ae57b9cec0d72c6cd193ae643a94dd48813961524","c2d32d0574948b8b2fda52fda405226be396fa8ace43b1f76bf48e2fd50db18d"],["f13b45c8da50dbab3c722c5756bdeab3e446279b21f3b8bc20a2ebb28e457c6d","f2a8c6aa53dbcb68329328ec877febbb5f9e04cf2f961a029f5d428d5b833334","7e69345bbfd04e3d96d55a52cc86b1a833ec8248bde9d3311c9b78387bcfd694"],["aa4a62acebcd6d91e4026fb838255eac4a19d357499099f121f57e96f3a9657b","cf072ceee6c030dc7145825418d81aee72ef44afb0634f4fd6ab1d6624c58797","1675e63f7c8b3bda0f8f4857a40b27a4a1cec69427cd72b9d400112fad0ce12c","42ca242b840a758c766dbe7378b6ef74723eb296af8dfcf8d810cb50a4dca2af","4e9f415d420ff6c2c4fed8af8a7c2746ebb55de9b1844dbafe0d361664a3d1c0","689773debc393efdc6b80b050756229554ac550fbcc7d4db190066437484d058","956a7222db5b593ba03079834d114ad58ec14d138711f648825582db2f02efd7","fb71e08d3a7557e4aa9285524172394eb5900638ebb0c9f0a27513e5ba1cee7c"],["fe7f2379cf5cea4bf2c75a40e5497553841eea57d9c1ffc038fcd8a5fee6d365","0c79d9039d18b95168110a7c4cf56ff93d2e814cba925341b294963e49c9538c","8ca419999c2dcaf8e8c71e0cd8346ebf2e4808a946d1a058de2547e42ad72bc9","8c50ae1b6be34eb8b87dd76f636c55fa1a4335a0cabc48fdafd73d0dbeda0167","a2dad4e905677ba19819501299fefbffa74332bf804bc49d534ebe2473038888","b2a10203eca8817f4086388bcc491a83918404fdd249f6f8b40a651eb30332ba","9a4b9cc193816a06cb6dba5f06ccd12df39e9323d0c939db9861ebf706405474"]]},{"id":"o18","text":"הסבירו את הביטוי \"אל תסתכל בקנקן אלא במה שיש בו\" וקשרו אותו לסיפור.","points":6,"need":2,"bonus":true,"groups":[["c2d32d0574948b8b2fda52fda405226be396fa8ace43b1f76bf48e2fd50db18d","8ad8e2053a65f9485c5e982ae57b9cec0d72c6cd193ae643a94dd48813961524","7ac3f206d56a59131fc9f89a317fe57d2ebb6572ce45116ea7ce673b24e74cdc","c6821965863ffdb66008a6900d360acc32cc0524e2efd1cab7d3b919c42faa72"],["f13b45c8da50dbab3c722c5756bdeab3e446279b21f3b8bc20a2ebb28e457c6d","d09e9f07733820eac31900c8b633a73be00ddb82176067b3b77aa0857ec821ac","f4b1d2c696ff189ab63439815171b3df467e7784a36f8e79d33e9f7e0549f1d2"]]}]}]};
+// Practice quiz runtime. Expects a global CFG built by build.mjs.
+// Answers are never in the page: only salted SHA-256 hashes of them.
+const $ = s => document.querySelector(s);
+const enc = new TextEncoder();
+async function h(s){const b=await crypto.subtle.digest("SHA-256",enc.encode(CFG.salt+s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");}
+const LETTERS = "אבגדהוזח";
+const finals = {"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"};
+function norm(w){return w.toLowerCase().replace(/[֑-ׇ]/g,"").replace(/[ךםןףץ]/g,c=>finals[c]);}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+const fmt = n => String(Math.round(n*10)/10);
+
+/* ---------- render ---------- */
+const form = $("#quiz");
+const host = $("#sections");
+let num = 0;
+CFG.sections.forEach(sec => {
+  const h2 = document.createElement("h2");
+  h2.innerHTML = `${esc(sec.title)} <small>(${esc(sec.sub)})</small>`;
+  host.appendChild(h2);
+  const box = document.createElement("div");
+  host.appendChild(box);
+  sec.items.forEach(q => {
+    const d = document.createElement("div"); d.className = "q"; d.dataset.id = q.id;
+    if (sec.type === "mc") {
+      d.innerHTML = `<div class="stem">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>` +
+        q.options.map((o,j)=>`<label class="opt"><input type="radio" name="${q.id}" value="${j}"><span>${LETTERS[j]}. ${esc(o)}</span></label>`).join("") +
+        `<div class="fb"></div>`;
+    } else if (sec.type === "match") {
+      const sel = name => `<select name="${name}"><option value="">— בחרו —</option>${sec.choices.map(p=>`<option>${esc(p)}</option>`).join("")}</select>`;
+      d.innerHTML = `<div class="${sec.quote ? "quote" : "stem"}">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>
+        <div class="qtrow">${sec.labels.map((lab,k)=>`<label>${esc(lab)}${sel(q.id+"_"+k)}</label>`).join("")}</div><div class="fb"></div>`;
+    } else {
+      const label = q.bonus ? "בונוס:" : (++num) + ".";
+      d.innerHTML = `<div class="stem">${label} ${esc(q.text)} <span class="pts">${fmt(q.points)} נק'</span></div><textarea name="${q.id}" placeholder="כתבו כאן את התשובה..."></textarea><div class="fb"></div>`;
+    }
+    if (q.fig) { const f = document.createElement("div"); f.className = "fig"; f.innerHTML = q.fig; d.firstElementChild.after(f); }
+    box.appendChild(d);
+  });
+});
+
+/* ---------- selection highlight + draft save ---------- */
+const KEY = "quiz:" + CFG.id;
+function markSel(){document.querySelectorAll(".opt").forEach(l=>l.classList.toggle("sel",l.querySelector("input").checked));}
+function save(){try{const data={name:$("#name").value};new FormData(form).forEach((v,k)=>data[k]=v);localStorage.setItem(KEY,JSON.stringify(data));}catch(e){}}
+function load(){try{const data=JSON.parse(localStorage.getItem(KEY)||"{}");if(data.name)$("#name").value=data.name;
+  for(const [k,v] of Object.entries(data)){const els=form.elements[k];if(!els)continue;
+    if(els instanceof RadioNodeList){els.forEach(r=>r.checked=(r.value===v));}else els.value=v;}}catch(e){}markSel();}
+form.addEventListener("change",()=>{markSel();save();});
+form.addEventListener("input",save);$("#name").addEventListener("input",save);
+load();
+
+/* ---------- grading ---------- */
+async function wordHashes(text){
+  const out=new Set();
+  const words=norm(text).split(/[^א-תa-z0-9]+/).filter(Boolean);
+  for(const w of words){
+    const vars=new Set([w]);
+    if(w.length>3 && "והבכלמש".includes(w[0])){vars.add(w.slice(1));
+      if(w.length>4 && "הבכלמש".includes(w[1])) vars.add(w.slice(2));}
+    for(const v of vars) for(let k=3;k<=v.length;k++) out.add(v.slice(0,k));
+  }
+  const arr=[...out];const hs=await Promise.all(arr.map(h));return new Set(hs);
+}
+function fb(el,cls,msg){el.className="fb show "+cls;el.textContent=msg;}
+
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const btn=$("#submit");btn.disabled=true;btn.textContent="מחשב...";
+  const scores = CFG.sections.map(()=>0);
+  let bonus=0, bonusMax=0;
+
+  for (const [si, sec] of CFG.sections.entries()) {
+    for (const q of sec.items) {
+      const box=document.querySelector(`.q[data-id="${q.id}"]`);
+      const f=box.querySelector(".fb");
+      if (sec.type === "mc") {
+        const picked=form.elements[q.id].value;
+        let correct=-1;
+        for(let j=0;j<q.options.length;j++) if(await h("mc|"+q.id+"|"+j)===q.h){correct=j;break;}
+        box.querySelectorAll(".opt").forEach((l,j)=>{l.classList.remove("sel");if(j===correct)l.classList.add("right");else if(String(j)===picked)l.classList.add("wrong");});
+        if(picked===String(correct)){scores[si]+=sec.points;fb(f,"ok","נכון! +"+fmt(sec.points));}
+        else fb(f,"bad",(picked===""?"לא נענתה. ":"לא נכון. ")+"התשובה הנכונה: "+LETTERS[correct]);
+      } else if (sec.type === "match") {
+        const per = sec.points / sec.labels.length;
+        let pts=0;const msgs=[];
+        for (const [k,lab] of sec.labels.entries()) {
+          const s=form.elements[q.id+"_"+k];
+          const ok = s.value && (await h("m|"+q.id+"|"+k+"|"+s.value))===q.h[k];
+          s.classList.add(ok?"right":"wrong");
+          if(ok)pts+=per;else{
+            let ans="";for(const p of sec.choices) if((await h("m|"+q.id+"|"+k+"|"+p))===q.h[k]){ans=p;break;}
+            msgs.push(lab.replace(/[?:]\s*$/,"")+": "+ans);
+          }
+        }
+        scores[si]+=pts;
+        fb(f,pts===sec.points?"ok":pts?"mid":"bad",pts===sec.points?"מצוין! +"+fmt(pts):`+${fmt(pts)}. התשובה הנכונה – `+msgs.join(", "));
+      } else {
+        if (q.bonus) bonusMax += q.points;
+        const txt=form.elements[q.id].value.trim();
+        if(!txt){fb(f,"bad","לא נענתה. 0 נק'");continue;}
+        const hs=await wordHashes(txt);
+        let hit=0;for(const g of q.groups) if(g.some(x=>hs.has(x))) hit++;
+        const got=Math.min(hit,q.need);
+        const pts=Math.round(q.points*got/q.need);
+        if(q.bonus)bonus+=pts;else scores[si]+=pts;
+        fb(f,pts===q.points?"ok":pts?"mid":"bad",`זוהו ${got} מתוך ${q.need} רעיונות מרכזיים · ציון משוער: ${pts}/${q.points}`);
+      }
+    }
+  }
+
+  const total=Math.round(scores.reduce((a,b)=>a+b,0));
+  const name=$("#name").value.trim();
+  const r=$("#result");
+  const pct = total / CFG.max;
+  r.innerHTML=`<div>${name?esc(name)+", ":""}הציון שלך:</div>
+    <div class="grade">${total}${bonus?` <span style="font-size:1.4rem">+ ${bonus} בונוס</span>`:""}</div>
+    <table>
+      ${CFG.sections.map((s,i)=>`<tr><td>${esc(s.short)}${s.type==="open"?" (משוער)":""}</td><td>${fmt(scores[i])} / ${fmt(s.max)}</td></tr>`).join("")}
+      ${bonusMax?`<tr><td>בונוס</td><td>${bonus} / ${bonusMax}</td></tr>`:""}
+    </table>
+    <p class="note">${pct>=.9?"כל הכבוד! 🌟":pct>=.75?"יפה מאוד! כדאי לחזור על מה שפספסת.":"כדאי לחזור על דף ההסברים ולנסות שוב."}</p>`;
+  r.classList.add("show");
+  form.querySelectorAll("input,select,textarea").forEach(x=>x.disabled=true);
+  btn.textContent="הוגש";
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+$("#reset").addEventListener("click",()=>{
+  try{localStorage.removeItem(KEY);}catch(e){}
+  HTMLFormElement.prototype.reset.call(form);
+  form.querySelectorAll("input,select,textarea").forEach(x=>{x.disabled=false;x.classList.remove("right","wrong");});
+  document.querySelectorAll(".opt").forEach(l=>l.classList.remove("right","wrong","sel"));
+  document.querySelectorAll(".fb").forEach(f=>f.className="fb");
+  $("#result").className="";$("#result").innerHTML="";
+  const b=$("#submit");b.disabled=false;b.textContent="הגשה וחישוב ציון";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>
