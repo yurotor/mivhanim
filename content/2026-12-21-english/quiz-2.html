@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בוחן (גרסה ב) – אנגלית</title>
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../content.css">
+<script src="../speak.js" defer></script>
+</head>
+<body class="doc" style="--subj:#2563eb">
+<main class="wrap">
+<a class="back" href="../../exam.html?id=2026-12-21-english">→ חזרה למבחן באנגלית</a>
+<section class="hero">
+  <span class="tag">אנגלית · בוחן תרגול</span>
+  <h1>בוחן באנגלית – גרסה ב – גרסה ב</h1>
+  <div class="hero-facts"><span>אוצר מילים (25 מילים + מילים נרדפות), Past Simple (חיובי, שלילי, שאלות כן/לא ו-WH, פעלים חריגים) והבנת הנקרא – Module E</span><span>100 נקודות + 5 בונוס</span></div>
+  <div class="namebox"><label for="name">שם:</label><input type="text" id="name" autocomplete="off"></div>
+</section>
+<nav class="subnav" aria-label="חומרי המבחן"><a href="study.html">📖 עזר ללמידה</a><a href="quiz-1.html" aria-current="page">✏️ בוחן</a><a href="answers.html#v2">✅ תשובות</a></nav>
+<nav class="vernav" aria-label="גרסאות הבוחן"><a href="quiz-1.html" data-v="1">גרסה א</a><a href="quiz-2.html" aria-current="page" data-v="2">גרסה ב</a><a href="quiz-3.html" data-v="3">גרסה ג</a></nav>
+
+<div id="result" aria-live="polite"></div>
+
+<form id="quiz" autocomplete="off">
+<div id="sections"></div>
+
+<div class="actions">
+  <button type="submit" id="submit">הגשה וחישוב ציון</button>
+  <button type="button" id="reset">התחלה מחדש</button>
+</div>
+<p class="note">בשאלות הפתוחות הציון מחושב אוטומטית לפי הרעיונות המרכזיים שמופיעים בתשובה, ולכן הוא משוער. כדאי שמבוגר יעבור על התשובות מול דף התשובות.</p>
+</form>
+</main>
+<script>
+const CFG = {"id":"2026-12-21-english:v2","salt":"2026-12-21-english|v2|","max":100,"sections":[{"type":"mc","title":"חלק א: אוצר מילים","short":"חלק א – אוצר מילים","points":3,"max":15,"sub":"3 נק' לכל שאלה – 15 נק'","items":[{"id":"q1","text":"מה פירוש המילה insect?","options":["גזר","סוד","חרק","חוש"],"h":"666de374992a46e100f2a7e42ce8ce79d9d70a3b99e32e9a2f34829b873963dd"},{"id":"q2","text":"מה פירוש המילה surprise?","options":["להפתיע","לנשום","לעצב","להניח"],"h":"75b51af4e94a6354f01c4aadb2f1b5381fb035b595c2b6fc153b60c59951a0de"},{"id":"q3","text":"Choose the correct word: Jerusalem is the ___ of Israel.","options":["source","capital","sense","carrot"],"h":"03c91f3dc18dd98d181eef679c6a41f0c2644a82cddaf7e7f3af9c4f8bcfb30a"},{"id":"q4","text":"Complete the sentence: I lent him my book, and yesterday I ___.","options":["got it back","designed it","breathed it","surprised it"],"h":"11210e760060199717db1331a6533fd62a8e5533f5749006d962c3a2160a4f45"},{"id":"q5","text":"Complete the sentence: Computers and phones are modern ___.","options":["insects","carrots","secrets","technology"],"h":"7e988bded255a0e34cb43a86762435c40335e92452eb5887f24db5ec76a654cb"}]},{"type":"match","title":"חלק ב: מילים נרדפות – התאימו לכל מילה את המילה הנרדפת","short":"חלק ב – מילים נרדפות","points":4,"max":20,"quote":false,"labels":["Synonym:"],"choices":["ordinary","very","enough","incorrect","very bad","happen","not nice"],"sub":"4 נק' לכל פריט – 20 נק'","items":[{"id":"m6","text":"adequate","h":["904891145117caf907395d2529e8720f8fe758288bb7fb82e76bad4aa5c04a42"]},{"id":"m7","text":"horrible","h":["49408c2e281287c09eeab58e6268cb4ca7961c2969dee89fc8cacdbc043c66d9"]},{"id":"m8","text":"extremely","h":["b028fa28a1f085b4f776e1c3ca607fabb6d505a6a7b7bc1dc2c3f43b26991a00"]},{"id":"m9","text":"occur","h":["1dce2cac6ab5390400c465e1305302419566274180fd820fedca3a3ea5193a2f"]},{"id":"m10","text":"everyday","h":["25364ff480c9caad1f46a63d4166e4d08c9313a8737f4f497b6f749c14ea8d4f"]}]},{"type":"mc","title":"חלק ג: דקדוק – Past Simple","short":"חלק ג – דקדוק","points":3,"max":15,"sub":"3 נק' לכל שאלה – 15 נק'","items":[{"id":"q11","text":"What is the past form of visit?","options":["visitted","visit","visited","visted"],"h":"9148458a584176a65c33a2f429fbd25779118e8fbf6e8e09a174df02b4f57a83"},{"id":"q12","text":"What is the past form of buy?","options":["buyed","bought","brought","buys"],"h":"2551f92aff29fd8c1e4a69348b596cddaca1f78af0e1f5d26d0de117edc0d002"},{"id":"q13","text":"Complete: She ___ (not / eat) breakfast this morning.","options":["didn't ate","doesn't eat","wasn't eat","didn't eat"],"h":"564bb74df29ada780213c085f8f7193f1d10f2118c513f82267a5c4c595c4c73"},{"id":"q14","text":"Choose the correct question:","options":["Did he win the game?","Did he won the game?","Was he win the game?","Do he won the game?"],"h":"e02fefdd869bdee9116db4f7ecfd2b42e71a58e699889e424b3712cf70628bfc"},{"id":"q15","text":"Complete: What ___ you ___ (see) at the zoo?","options":["did … saw","did … see","were … see","do … saw"],"h":"992f15e399cc200f70a912961df66c90b7afb19ac5ba99eee6b3fe9abe9b41d9"}]},{"type":"mc","title":"חלק ד: הבנת הנקרא – שאלות אמריקאיות","short":"חלק ד – הבנת הנקרא","points":5,"max":30,"sub":"5 נק' לכל שאלה – 30 נק'","items":[{"id":"q16","text":"Where do engineers look for ideas, according to paragraph 1?","options":["In old books","In other countries","In nature – plants, animals and insects","In the mountains only"],"h":"89a20b3abae2145b51067d24967e9517f8313de23c3a2aba6aeae09fd9f5259e","fig":"\u003cdiv class=\"box\" dir=\"ltr\" lang=\"en\" style=\"text-align:left;line-height:1.7\">\u003cb>Ideas from Nature\u003c/b>\u003cbr>\nMany inventions come from nature. Engineers look at plants, animals and insects, and they ask: \"How does nature do it?\"\u003cbr>\nIn 1941, a Swiss engineer, George de Mestral, went for a walk in the mountains with his dog. When he got back home, he saw that small seeds from a plant were stuck in his dog's fur and on his clothes. He wanted to know the secret, so he looked at the seeds under a microscope. He saw hundreds of tiny hooks. The hooks caught on anything soft, such as fur or cloth.\u003cbr>\nDe Mestral had an idea: two strips – one with hooks and one with soft loops. He called his invention Velcro. Originally, many people laughed at it. In fact, it took him more than ten years to make it work well. Today, we use Velcro on shoes, bags and even space suits.\u003cbr>\nNature is an enormous source of ideas. Scientists say that we are only at the beginning.\u003c/div>"},{"id":"q17","text":"What did de Mestral see when he got back home?","options":["Seeds stuck in his dog's fur","An insect on his clothes","A broken shoe","A new plant in his garden"],"h":"7076680218fe08fbf3a320fde99503e0b92d8017bb5678db97a076912f98a96f"},{"id":"q18","text":"What did he see under the microscope?","options":["Small insects","Hundreds of tiny hooks","Soft loops","Fur"],"h":"cf71325423823979f210f48309c61b9ef17860934d067124ac2ec1b15a605c5a"},{"id":"q19","text":"In paragraph 2, \"such as fur or cloth\" gives –","options":["a reason","a result","examples","a time"],"h":"e72ab5e4725cc62c7c18a4f13f63a53d14bfa4163b28f1f93e9abc6678c8c3b9"},{"id":"q20","text":"How did people feel about Velcro at first?","options":["They loved it.","They used it on space suits.","They were afraid of it.","Many laughed at it."],"h":"8ee118a0a035774c4e33058835c51cc9bb7365a3d34e332e42a08183a1d97796"},{"id":"q21","text":"Which sentence is true according to the text?","options":["Velcro worked well from the first day.","It took more than ten years to make Velcro work well.","De Mestral was a scientist from France.","Velcro has only hooks."],"h":"34ed8d0c62f907fdcf5c8b070becdab2b24b31a1e4fc82810e19875e54884637"}]},{"type":"open","title":"חלק ה: הבנת הנקרא – שאלות פתוחות (ענו באנגלית)","short":"חלק ה – שאלות פתוחות","max":20,"sub":"20 נק' + 5 בונוס","items":[{"id":"o22","text":"What two parts does Velcro have? Write them.","points":10,"need":2,"bonus":false,"groups":[["24b065bfa0af702fec13e159fcbe1c4d072e374070a19a72b559a05a17489df4"],["52b3ff18f4094bba740671f984fe3598ee622747e76280007af1cf8793dff6ed","eeecd0682b6e8ccf6849abba25e1901cef0aa757c9af7780fdbdf81874fc239b"]]},{"id":"o23","text":"Where do we use Velcro today? Write two examples.","points":10,"need":2,"bonus":false,"groups":[["524247af7fecc1261d8ff96b996d11b02f21f5b6eafb464a6a6eb2f3f5b6a6c3"],["2e2e46e51acb0b8e2d8d98eb2c4fa56a19e653cbcf08a2a803c9ee12159c348a"],["c81bca32d52279946b568fa0559b2c07ac68243e41bb4dd7962c518751e5e468","5aa9d3eeefe8ed0adcc0beb766062d310da36a8cba4d19a6cf2d4458b0d16f92"]]},{"id":"o24","text":"Write one sentence with one of these words: assume · design · natural · such as","points":5,"need":2,"bonus":true,"groups":[["9a755200a44f74e93f289a5053d7735c4299d9b89ff76964a2f255e55882238f","efe5bab2a38bdf68f086c8cb580a116f1cd29f280d83e10eab67909c108a508c","0558578b5c66ed5e21ceef2846d8321d342d920bc12bbc082efda99e4520a9a2","9000e6ea6b164c72c7195586f5c6485cd433adb0cb919372fb19aa6331aeecda"],["da6b4abef1b7b45e7347f1f658fd889d1b5b837184ea08bbcb67d7c57b598c48","4865f2f25046fb7506e357a5b194488cccd040e084e11f58243b45bb0d9173c5","4b5e6a7dba745eb703d6307e6dc02d53d53ca6ec72c4174daa1684bd47edef72","30fd7f327707f245cb5340058a7d1ecaeecc8af66d3560046ea2ca6207b7c614","cc0243260ff915c655e9db2e0f9a41dc5b4444a5a30797806dd4b51d85c63f0a","72ee68764b75677538809e701a30a1c4e3a3643220867862e7ddc6bb379769ee","11dc0bb5ff5eb8e10986d8679c2f457621edf6b6ffd7b007786161ce7caa811d","ed0374a2c850a1627cfcfae423fa630c07ccc349cc74e926ce070ff1a3789a53","5325e1c47a9909b74e96ef024298708c159d461bf2cbcac24d4ab50e1c965ac2","e9f9b21835ab66a20075ce22beea2a7902c95f473f117a3542272259b1b4e0d1","93c35f63c2f8c4c9b62cd7919ec0be29e82b65ca8e193abc88691a4a52e72579"]]}]}]};
+// Practice quiz runtime. Expects a global CFG built by build.mjs.
+// Answers are never in the page: only salted SHA-256 hashes of them.
+const $ = s => document.querySelector(s);
+const enc = new TextEncoder();
+async function h(s){const b=await crypto.subtle.digest("SHA-256",enc.encode(CFG.salt+s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");}
+const LETTERS = "אבגדהוזח";
+const finals = {"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"};
+function norm(w){return w.toLowerCase().replace(/[֑-ׇ]/g,"").replace(/[ךםןףץ]/g,c=>finals[c]);}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+const fmt = n => String(Math.round(n*10)/10);
+
+/* ---------- render ---------- */
+const form = $("#quiz");
+const host = $("#sections");
+let num = 0;
+CFG.sections.forEach(sec => {
+  const h2 = document.createElement("h2");
+  h2.innerHTML = `${esc(sec.title)} <small>(${esc(sec.sub)})</small>`;
+  host.appendChild(h2);
+  const box = document.createElement("div");
+  host.appendChild(box);
+  sec.items.forEach(q => {
+    const d = document.createElement("div"); d.className = "q"; d.dataset.id = q.id;
+    if (sec.type === "mc") {
+      d.innerHTML = `<div class="stem">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>` +
+        q.options.map((o,j)=>`<label class="opt"><input type="radio" name="${q.id}" value="${j}"><span>${LETTERS[j]}. ${esc(o)}</span></label>`).join("") +
+        `<div class="fb"></div>`;
+    } else if (sec.type === "match") {
+      const sel = name => `<select name="${name}"><option value="">— בחרו —</option>${sec.choices.map(p=>`<option>${esc(p)}</option>`).join("")}</select>`;
+      d.innerHTML = `<div class="${sec.quote ? "quote" : "stem"}">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>
+        <div class="qtrow">${sec.labels.map((lab,k)=>`<label>${esc(lab)}${sel(q.id+"_"+k)}</label>`).join("")}</div><div class="fb"></div>`;
+    } else {
+      const label = q.bonus ? "בונוס:" : (++num) + ".";
+      d.innerHTML = `<div class="stem">${label} ${esc(q.text)} <span class="pts">${fmt(q.points)} נק'</span></div><textarea name="${q.id}" placeholder="כתבו כאן את התשובה..."></textarea><div class="fb"></div>`;
+    }
+    if (q.fig) { const f = document.createElement("div"); f.className = "fig"; f.innerHTML = q.fig; d.firstElementChild.after(f); }
+    box.appendChild(d);
+  });
+});
+
+/* ---------- selection highlight + draft save ---------- */
+const KEY = "quiz:" + CFG.id;
+function markSel(){document.querySelectorAll(".opt").forEach(l=>l.classList.toggle("sel",l.querySelector("input").checked));}
+function save(){try{const data={name:$("#name").value};new FormData(form).forEach((v,k)=>data[k]=v);localStorage.setItem(KEY,JSON.stringify(data));}catch(e){}}
+function load(){try{const data=JSON.parse(localStorage.getItem(KEY)||"{}");if(data.name)$("#name").value=data.name;
+  for(const [k,v] of Object.entries(data)){const els=form.elements[k];if(!els)continue;
+    if(els instanceof RadioNodeList){els.forEach(r=>r.checked=(r.value===v));}else els.value=v;}}catch(e){}markSel();}
+form.addEventListener("change",()=>{markSel();save();});
+form.addEventListener("input",save);$("#name").addEventListener("input",save);
+load();
+
+/* ---------- grading ---------- */
+async function wordHashes(text){
+  const out=new Set();
+  const words=norm(text).split(/[^א-תa-z0-9]+/).filter(Boolean);
+  for(const w of words){
+    const vars=new Set([w]);
+    if(w.length>3 && "והבכלמש".includes(w[0])){vars.add(w.slice(1));
+      if(w.length>4 && "הבכלמש".includes(w[1])) vars.add(w.slice(2));}
+    for(const v of vars) for(let k=3;k<=v.length;k++) out.add(v.slice(0,k));
+  }
+  const arr=[...out];const hs=await Promise.all(arr.map(h));return new Set(hs);
+}
+function fb(el,cls,msg){el.className="fb show "+cls;el.textContent=msg;}
+
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const btn=$("#submit");btn.disabled=true;btn.textContent="מחשב...";
+  const scores = CFG.sections.map(()=>0);
+  let bonus=0, bonusMax=0;
+
+  for (const [si, sec] of CFG.sections.entries()) {
+    for (const q of sec.items) {
+      const box=document.querySelector(`.q[data-id="${q.id}"]`);
+      const f=box.querySelector(".fb");
+      if (sec.type === "mc") {
+        const picked=form.elements[q.id].value;
+        let correct=-1;
+        for(let j=0;j<q.options.length;j++) if(await h("mc|"+q.id+"|"+j)===q.h){correct=j;break;}
+        box.querySelectorAll(".opt").forEach((l,j)=>{l.classList.remove("sel");if(j===correct)l.classList.add("right");else if(String(j)===picked)l.classList.add("wrong");});
+        if(picked===String(correct)){scores[si]+=sec.points;fb(f,"ok","נכון! +"+fmt(sec.points));}
+        else fb(f,"bad",(picked===""?"לא נענתה. ":"לא נכון. ")+"התשובה הנכונה: "+LETTERS[correct]);
+      } else if (sec.type === "match") {
+        const per = sec.points / sec.labels.length;
+        let pts=0;const msgs=[];
+        for (const [k,lab] of sec.labels.entries()) {
+          const s=form.elements[q.id+"_"+k];
+          const ok = s.value && (await h("m|"+q.id+"|"+k+"|"+s.value))===q.h[k];
+          s.classList.add(ok?"right":"wrong");
+          if(ok)pts+=per;else{
+            let ans="";for(const p of sec.choices) if((await h("m|"+q.id+"|"+k+"|"+p))===q.h[k]){ans=p;break;}
+            msgs.push(lab.replace(/[?:]\s*$/,"")+": "+ans);
+          }
+        }
+        scores[si]+=pts;
+        fb(f,pts===sec.points?"ok":pts?"mid":"bad",pts===sec.points?"מצוין! +"+fmt(pts):`+${fmt(pts)}. התשובה הנכונה – `+msgs.join(", "));
+      } else {
+        if (q.bonus) bonusMax += q.points;
+        const txt=form.elements[q.id].value.trim();
+        if(!txt){fb(f,"bad","לא נענתה. 0 נק'");continue;}
+        const hs=await wordHashes(txt);
+        let hit=0;for(const g of q.groups) if(g.some(x=>hs.has(x))) hit++;
+        const got=Math.min(hit,q.need);
+        const pts=Math.round(q.points*got/q.need);
+        if(q.bonus)bonus+=pts;else scores[si]+=pts;
+        fb(f,pts===q.points?"ok":pts?"mid":"bad",`זוהו ${got} מתוך ${q.need} רעיונות מרכזיים · ציון משוער: ${pts}/${q.points}`);
+      }
+    }
+  }
+
+  const total=Math.round(scores.reduce((a,b)=>a+b,0));
+  const name=$("#name").value.trim();
+  const r=$("#result");
+  const pct = total / CFG.max;
+  r.innerHTML=`<div>${name?esc(name)+", ":""}הציון שלך:</div>
+    <div class="grade">${total}${bonus?` <span style="font-size:1.4rem">+ ${bonus} בונוס</span>`:""}</div>
+    <table>
+      ${CFG.sections.map((s,i)=>`<tr><td>${esc(s.short)}${s.type==="open"?" (משוער)":""}</td><td>${fmt(scores[i])} / ${fmt(s.max)}</td></tr>`).join("")}
+      ${bonusMax?`<tr><td>בונוס</td><td>${bonus} / ${bonusMax}</td></tr>`:""}
+    </table>
+    <p class="note">${pct>=.9?"כל הכבוד! 🌟":pct>=.75?"יפה מאוד! כדאי לחזור על מה שפספסת.":"כדאי לחזור על דף ההסברים ולנסות שוב."}</p>`;
+  r.classList.add("show");
+  form.querySelectorAll("input,select,textarea").forEach(x=>x.disabled=true);
+  btn.textContent="הוגש";
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+$("#reset").addEventListener("click",()=>{
+  try{localStorage.removeItem(KEY);}catch(e){}
+  HTMLFormElement.prototype.reset.call(form);
+  form.querySelectorAll("input,select,textarea").forEach(x=>{x.disabled=false;x.classList.remove("right","wrong");});
+  document.querySelectorAll(".opt").forEach(l=>l.classList.remove("right","wrong","sel"));
+  document.querySelectorAll(".fb").forEach(f=>f.className="fb");
+  $("#result").className="";$("#result").innerHTML="";
+  const b=$("#submit");b.disabled=false;b.textContent="הגשה וחישוב ציון";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>

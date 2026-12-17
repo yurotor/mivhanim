@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בוחן (גרסה א) – אנגלית</title>
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../content.css">
+<script src="../speak.js" defer></script>
+</head>
+<body class="doc" style="--subj:#2563eb">
+<main class="wrap">
+<a class="back" href="../../exam.html?id=2026-12-21-english">→ חזרה למבחן באנגלית</a>
+<section class="hero">
+  <span class="tag">אנגלית · בוחן תרגול</span>
+  <h1>בוחן באנגלית – גרסה א – גרסה א</h1>
+  <div class="hero-facts"><span>אוצר מילים (25 מילים + מילים נרדפות), Past Simple (חיובי, שלילי, שאלות כן/לא ו-WH, פעלים חריגים) והבנת הנקרא – Module E</span><span>100 נקודות + 5 בונוס</span></div>
+  <div class="namebox"><label for="name">שם:</label><input type="text" id="name" autocomplete="off"></div>
+</section>
+<nav class="subnav" aria-label="חומרי המבחן"><a href="study.html">📖 עזר ללמידה</a><a href="quiz-1.html" aria-current="page">✏️ בוחן</a><a href="answers.html#v1">✅ תשובות</a></nav>
+<nav class="vernav" aria-label="גרסאות הבוחן"><a href="quiz-1.html" aria-current="page" data-v="1">גרסה א</a><a href="quiz-2.html" data-v="2">גרסה ב</a><a href="quiz-3.html" data-v="3">גרסה ג</a></nav>
+
+<div id="result" aria-live="polite"></div>
+
+<form id="quiz" autocomplete="off">
+<div id="sections"></div>
+
+<div class="actions">
+  <button type="submit" id="submit">הגשה וחישוב ציון</button>
+  <button type="button" id="reset">התחלה מחדש</button>
+</div>
+<p class="note">בשאלות הפתוחות הציון מחושב אוטומטית לפי הרעיונות המרכזיים שמופיעים בתשובה, ולכן הוא משוער. כדאי שמבוגר יעבור על התשובות מול דף התשובות.</p>
+</form>
+</main>
+<script>
+const CFG = {"id":"2026-12-21-english:v1","salt":"2026-12-21-english|v1|","max":100,"sections":[{"type":"mc","title":"חלק א: אוצר מילים","short":"חלק א – אוצר מילים","points":3,"max":15,"sub":"3 נק' לכל שאלה – 15 נק'","items":[{"id":"q1","text":"מה פירוש המילה invention?","options":["מהנדס","המצאה","טכנולוגיה","מקור"],"h":"40db3b921958de0eb0c5aa526cd129d02551010e172bd780013443a4c53ce7c3"},{"id":"q2","text":"מה פירוש המילה breathe?","options":["לנשום","להפתיע","להניח","לחזור"],"h":"9d41bf57ddadc1f437bf416c5690ce6920acd8453568e94340a908067c02cfb2"},{"id":"q3","text":"Choose the correct word: A carrot is a kind of ___.","options":["insect","invention","vegetable","engineer"],"h":"6ddef77b551f6b95e08baa5785687e8d4d5ec50a4e033a012176483cd08241e7"},{"id":"q4","text":"Complete the sentence: This old bridge is made of ___.","options":["secret","expert","technology","iron"],"h":"de6a7789d4bc3243692963c3cb2b49e5b15198185e795f5a7f359d24b2803402"},{"id":"q5","text":"Complete the sentence: She knows everything about insects. She is an ___.","options":["expert","iron","invention","capital"],"h":"afc766479ca6172ec65d2f0b0fe68c3bdd8a1a011d1925de70d3b5df191b59b4"}]},{"type":"match","title":"חלק ב: מילים נרדפות – התאימו לכל מילה את המילה הנרדפת","short":"חלק ב – מילים נרדפות","points":4,"max":20,"quote":false,"labels":["Synonym:"],"choices":["everyday","extremely","adequate","false","horrible","occur","unkind"],"sub":"4 נק' לכל פריט – 20 נק'","items":[{"id":"m6","text":"ordinary","h":["f71bc0b12b03840640cd7d02bd0ded10efdd492be43c85a48e2e414db52b38d1"]},{"id":"m7","text":"very","h":["6fbbca90e1bdda50c1ae24b26977366a24ab87af5c1e99d15dd6fad0f667346e"]},{"id":"m8","text":"happen","h":["259fc3c06759f14f0b988d6d5a678d4f83f4c4713dbc698d7f7c5621e42920ba"]},{"id":"m9","text":"not nice","h":["0b69c3169fba3a99d8e6cbc0cdcf1690195d19b81c58ca5f33c86a4b2f89789b"]},{"id":"m10","text":"incorrect","h":["c79b7fdae1e4e1b1d170a47e4e6218dabecffad0fd8ded85916709c4e3d2b73c"]}]},{"type":"mc","title":"חלק ג: דקדוק – Past Simple","short":"חלק ג – דקדוק","points":3,"max":15,"sub":"3 נק' לכל שאלה – 15 נק'","items":[{"id":"q11","text":"What is the past form of play?","options":["plaied","played","plaid","playd"],"h":"1bf137b5948a9955dceef330c34607b3385e0980e30e5620dce19473b58509b9"},{"id":"q12","text":"Complete: We ___ (clean) our room yesterday.","options":["clean","cleans","cleaned","did cleaned"],"h":"4d0dfac0d477e889e79047c2419485a33ca90274318b45b450ff8828c91610ab"},{"id":"q13","text":"Complete: They ___ (not / go) to school on Sunday.","options":["didn't go","didn't went","don't went","not go"],"h":"662d12cac8073929c0e30c270883e800bb51437e3a0e4a665cb295a2b08e892a"},{"id":"q14","text":"Complete: ___ you ___ (call) your friend yesterday?","options":["Do … called","Did … called","Were … call","Did … call"],"h":"f11e292538ed88521da3ccaac110cfebc7af2c871c5c21a220a31d72b02fb866"},{"id":"q15","text":"Complete: Where ___ they ___ (travel) last summer?","options":["did … travel","did … travelled","were … travel","do … travelled"],"h":"8f4d4a0074a60e81df93915a4cc4c89541182925f580817d64fc7f66806b897f"}]},{"type":"mc","title":"חלק ד: הבנת הנקרא – שאלות אמריקאיות","short":"חלק ד – הבנת הנקרא","points":5,"max":30,"sub":"5 נק' לכל שאלה – 30 נק'","items":[{"id":"q16","text":"How did Louis Braille become blind?","options":["He was born blind.","He had an accident when he was three.","He read too many books.","A soldier hurt him."],"h":"294f14a77f52bac3e87e0c8a7f28231560a4943884cd38ee634dc0226245c12c","fig":"\u003cdiv class=\"box\" dir=\"ltr\" lang=\"en\" style=\"text-align:left;line-height:1.7\">\u003cb>Reading with Your Fingers\u003c/b>\u003cbr>\nLouis Braille was born in France in 1809. When he was three years old, he had an accident in his father's workshop, and he became blind. He was unable to read ordinary books, but he wanted to learn.\u003cbr>\nAt ten, Louis went to a special school for blind children in Paris, the capital of France. The school had a few enormous books with big letters, but they were very heavy and extremely slow to read.\u003cbr>\nOne day, a soldier visited the school. He showed the students \"night writing\" – a secret code of dots. Soldiers originally used it to read messages in the dark. The code was hard, so Louis decided to make a simpler one. In 1824, when he was only fifteen, he finished his invention: six small dots that you touch with your fingers.\u003cbr>\nAt first, many teachers didn't like it. In fact, people started to use it widely only after Louis died. Today, blind people all over the world read Braille.\u003c/div>"},{"id":"q17","text":"Why did Louis go to a school in Paris?","options":["It was a school for blind children.","His father worked there.","It was near his home.","He wanted to be a soldier."],"h":"384263b39fb2076eff8130951d68bfbb523b5123100e1140512ab5a61acec1af"},{"id":"q18","text":"What was the problem with the books at the school?","options":["They were in a secret code.","They were too small.","They were enormous, heavy and slow to read.","There were no books."],"h":"49de3bfde4c0334f1d2c6b724f4ab7870c8e4f1efdfb4482b72a68d430d1bcbc"},{"id":"q19","text":"What did soldiers originally use \"night writing\" for?","options":["To teach blind children","To read messages in the dark","To write books","To send letters home"],"h":"e1aee85198ecbedfa91bd908cc912d8252f43540047a2eb3c2fd8469cec30a1e"},{"id":"q20","text":"How old was Louis when he finished his invention?","options":["three","ten","twenty","fifteen"],"h":"9c59e67952d4d3744762db12af9bfc5cc08d6619811e1b7e1be5d8fc015b5e6d"},{"id":"q21","text":"The word \"so\" in paragraph 3 introduces –","options":["a result","an example","a time","a place"],"h":"2b6eb81570a83104a6accc251b074721d88cb0a5d028ac1b6442d6238ed033aa"}]},{"type":"open","title":"חלק ה: הבנת הנקרא – שאלות פתוחות (ענו באנגלית)","short":"חלק ה – שאלות פתוחות","max":20,"sub":"20 נק' + 5 בונוס","items":[{"id":"o22","text":"What is Braille? Write two details from the text.","points":10,"need":2,"bonus":false,"groups":[["d82a7d2dd397e612c7f41504aa5010b0606b6f67fb5454e4d54a576418de9df2","646851c8f232178bbd48f28a286d100b9b842ae5cddf92544947cef631165dfd"],["84d4f801c123a359d2a3bd6de5951653d94f6767d74adb86693bb60635425447","c121c4ef4461fe6a13f8eac9f442a91986233073dca4f0da6d958f42bc910bfc","749241a7a129037f6a9fced5883b24e89035c5e2c8e964d9e0c5fab6a4df4f00"],["41a3f98b0162cd655b39ab31b83bb52dbf24fac4e05c6aa0adb48b0a7c7a206d"]]},{"id":"o23","text":"Did teachers like Braille's invention at first? What happened after Louis died?","points":10,"need":2,"bonus":false,"groups":[["db3a7442f665028df53f6e04624bc0a0f970ce18e86070567b8a4bae119430eb","6b0770be0cd0c89477e0c209ce40d12138bd9d528cb01351aef918b7bd846834"],["376fe71efee4cb05db61b47fce44aceaf3a6bb8b3f850f714c96ad73aaacd2ab","e56340866d1dec96fe7f04b348fe5a0ba4d83c08f456c4242584e3a32c3a8e81","e47c2cdf0771aceeee37a6327a84bee34e1512f5ea34cadc3909b32508d63ef9","b1f92e7f9c1fc86cb166e718cb1fe26c6059fa8761b4de28bb6fb4846714d052"]]},{"id":"o24","text":"Write one sentence with one of these words: assume · design · natural · such as","points":5,"need":2,"bonus":true,"groups":[["e199afc1409a5f85cca55666c49a9ef4b3ff2575927ca7f581e73c640dbb9935","36cc1af339a1292d3918d80eb99c04a05b291550ea549cab0da47e036060b4ab","d00f0696a92b2462c54976bbf703c5dc49362d5bb49b3d4e35a686b27a97e6c8","1f9a5f87bbe1e73241a909f38d5f6675332bdb9257039cd65827391d32af563e"],["f534bb3a37d761d7dbd50ae52617a8e40e4c6ce8849cbb0a91fd000641ee8dce","450cf3c964d369b63a3bfd453181e27ea99fd5b49c506c37e06e1bba5a4f0939","47794af640a52c4835d69095ec3bbe6346a8b1571abff381eef70ad692a436de","4d807cbe754894dd703fbf89c94bd9698cc082161723a2124ddf4a03d1408bfd","da34998673f4eebc6e61121bdddf2bb7bd3731618a4a2df1709e9c9d21f48fa5","fa1a7f0a24c767533fb619086e68ff6793f221cd9964b9d98934e0858b6cba99","aad4f31ad59cb1a75c93a69c32061d839a57ab005dfcf09d65e641b8072137c7","7308f17704d7c29725bc77158bbe108f8c78d19850141d5b583736acac84b1bd","f5ff1e65bdc058a038c772697479c3b8eaec27a03aef97b66da87226bff14fca","8fadabac97eb6477a11837ed2355691039642677c8fcb3e80955680d6640cc32","1f40add298a14f49d3589e5af9bb132d08347fde460f647a3d4013e322e7b19e"]]}]}]};
+// Practice quiz runtime. Expects a global CFG built by build.mjs.
+// Answers are never in the page: only salted SHA-256 hashes of them.
+const $ = s => document.querySelector(s);
+const enc = new TextEncoder();
+async function h(s){const b=await crypto.subtle.digest("SHA-256",enc.encode(CFG.salt+s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");}
+const LETTERS = "אבגדהוזח";
+const finals = {"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"};
+function norm(w){return w.toLowerCase().replace(/[֑-ׇ]/g,"").replace(/[ךםןףץ]/g,c=>finals[c]);}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+const fmt = n => String(Math.round(n*10)/10);
+
+/* ---------- render ---------- */
+const form = $("#quiz");
+const host = $("#sections");
+let num = 0;
+CFG.sections.forEach(sec => {
+  const h2 = document.createElement("h2");
+  h2.innerHTML = `${esc(sec.title)} <small>(${esc(sec.sub)})</small>`;
+  host.appendChild(h2);
+  const box = document.createElement("div");
+  host.appendChild(box);
+  sec.items.forEach(q => {
+    const d = document.createElement("div"); d.className = "q"; d.dataset.id = q.id;
+    if (sec.type === "mc") {
+      d.innerHTML = `<div class="stem">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>` +
+        q.options.map((o,j)=>`<label class="opt"><input type="radio" name="${q.id}" value="${j}"><span>${LETTERS[j]}. ${esc(o)}</span></label>`).join("") +
+        `<div class="fb"></div>`;
+    } else if (sec.type === "match") {
+      const sel = name => `<select name="${name}"><option value="">— בחרו —</option>${sec.choices.map(p=>`<option>${esc(p)}</option>`).join("")}</select>`;
+      d.innerHTML = `<div class="${sec.quote ? "quote" : "stem"}">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>
+        <div class="qtrow">${sec.labels.map((lab,k)=>`<label>${esc(lab)}${sel(q.id+"_"+k)}</label>`).join("")}</div><div class="fb"></div>`;
+    } else {
+      const label = q.bonus ? "בונוס:" : (++num) + ".";
+      d.innerHTML = `<div class="stem">${label} ${esc(q.text)} <span class="pts">${fmt(q.points)} נק'</span></div><textarea name="${q.id}" placeholder="כתבו כאן את התשובה..."></textarea><div class="fb"></div>`;
+    }
+    if (q.fig) { const f = document.createElement("div"); f.className = "fig"; f.innerHTML = q.fig; d.firstElementChild.after(f); }
+    box.appendChild(d);
+  });
+});
+
+/* ---------- selection highlight + draft save ---------- */
+const KEY = "quiz:" + CFG.id;
+function markSel(){document.querySelectorAll(".opt").forEach(l=>l.classList.toggle("sel",l.querySelector("input").checked));}
+function save(){try{const data={name:$("#name").value};new FormData(form).forEach((v,k)=>data[k]=v);localStorage.setItem(KEY,JSON.stringify(data));}catch(e){}}
+function load(){try{const data=JSON.parse(localStorage.getItem(KEY)||"{}");if(data.name)$("#name").value=data.name;
+  for(const [k,v] of Object.entries(data)){const els=form.elements[k];if(!els)continue;
+    if(els instanceof RadioNodeList){els.forEach(r=>r.checked=(r.value===v));}else els.value=v;}}catch(e){}markSel();}
+form.addEventListener("change",()=>{markSel();save();});
+form.addEventListener("input",save);$("#name").addEventListener("input",save);
+load();
+
+/* ---------- grading ---------- */
+async function wordHashes(text){
+  const out=new Set();
+  const words=norm(text).split(/[^א-תa-z0-9]+/).filter(Boolean);
+  for(const w of words){
+    const vars=new Set([w]);
+    if(w.length>3 && "והבכלמש".includes(w[0])){vars.add(w.slice(1));
+      if(w.length>4 && "הבכלמש".includes(w[1])) vars.add(w.slice(2));}
+    for(const v of vars) for(let k=3;k<=v.length;k++) out.add(v.slice(0,k));
+  }
+  const arr=[...out];const hs=await Promise.all(arr.map(h));return new Set(hs);
+}
+function fb(el,cls,msg){el.className="fb show "+cls;el.textContent=msg;}
+
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const btn=$("#submit");btn.disabled=true;btn.textContent="מחשב...";
+  const scores = CFG.sections.map(()=>0);
+  let bonus=0, bonusMax=0;
+
+  for (const [si, sec] of CFG.sections.entries()) {
+    for (const q of sec.items) {
+      const box=document.querySelector(`.q[data-id="${q.id}"]`);
+      const f=box.querySelector(".fb");
+      if (sec.type === "mc") {
+        const picked=form.elements[q.id].value;
+        let correct=-1;
+        for(let j=0;j<q.options.length;j++) if(await h("mc|"+q.id+"|"+j)===q.h){correct=j;break;}
+        box.querySelectorAll(".opt").forEach((l,j)=>{l.classList.remove("sel");if(j===correct)l.classList.add("right");else if(String(j)===picked)l.classList.add("wrong");});
+        if(picked===String(correct)){scores[si]+=sec.points;fb(f,"ok","נכון! +"+fmt(sec.points));}
+        else fb(f,"bad",(picked===""?"לא נענתה. ":"לא נכון. ")+"התשובה הנכונה: "+LETTERS[correct]);
+      } else if (sec.type === "match") {
+        const per = sec.points / sec.labels.length;
+        let pts=0;const msgs=[];
+        for (const [k,lab] of sec.labels.entries()) {
+          const s=form.elements[q.id+"_"+k];
+          const ok = s.value && (await h("m|"+q.id+"|"+k+"|"+s.value))===q.h[k];
+          s.classList.add(ok?"right":"wrong");
+          if(ok)pts+=per;else{
+            let ans="";for(const p of sec.choices) if((await h("m|"+q.id+"|"+k+"|"+p))===q.h[k]){ans=p;break;}
+            msgs.push(lab.replace(/[?:]\s*$/,"")+": "+ans);
+          }
+        }
+        scores[si]+=pts;
+        fb(f,pts===sec.points?"ok":pts?"mid":"bad",pts===sec.points?"מצוין! +"+fmt(pts):`+${fmt(pts)}. התשובה הנכונה – `+msgs.join(", "));
+      } else {
+        if (q.bonus) bonusMax += q.points;
+        const txt=form.elements[q.id].value.trim();
+        if(!txt){fb(f,"bad","לא נענתה. 0 נק'");continue;}
+        const hs=await wordHashes(txt);
+        let hit=0;for(const g of q.groups) if(g.some(x=>hs.has(x))) hit++;
+        const got=Math.min(hit,q.need);
+        const pts=Math.round(q.points*got/q.need);
+        if(q.bonus)bonus+=pts;else scores[si]+=pts;
+        fb(f,pts===q.points?"ok":pts?"mid":"bad",`זוהו ${got} מתוך ${q.need} רעיונות מרכזיים · ציון משוער: ${pts}/${q.points}`);
+      }
+    }
+  }
+
+  const total=Math.round(scores.reduce((a,b)=>a+b,0));
+  const name=$("#name").value.trim();
+  const r=$("#result");
+  const pct = total / CFG.max;
+  r.innerHTML=`<div>${name?esc(name)+", ":""}הציון שלך:</div>
+    <div class="grade">${total}${bonus?` <span style="font-size:1.4rem">+ ${bonus} בונוס</span>`:""}</div>
+    <table>
+      ${CFG.sections.map((s,i)=>`<tr><td>${esc(s.short)}${s.type==="open"?" (משוער)":""}</td><td>${fmt(scores[i])} / ${fmt(s.max)}</td></tr>`).join("")}
+      ${bonusMax?`<tr><td>בונוס</td><td>${bonus} / ${bonusMax}</td></tr>`:""}
+    </table>
+    <p class="note">${pct>=.9?"כל הכבוד! 🌟":pct>=.75?"יפה מאוד! כדאי לחזור על מה שפספסת.":"כדאי לחזור על דף ההסברים ולנסות שוב."}</p>`;
+  r.classList.add("show");
+  form.querySelectorAll("input,select,textarea").forEach(x=>x.disabled=true);
+  btn.textContent="הוגש";
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+$("#reset").addEventListener("click",()=>{
+  try{localStorage.removeItem(KEY);}catch(e){}
+  HTMLFormElement.prototype.reset.call(form);
+  form.querySelectorAll("input,select,textarea").forEach(x=>{x.disabled=false;x.classList.remove("right","wrong");});
+  document.querySelectorAll(".opt").forEach(l=>l.classList.remove("right","wrong","sel"));
+  document.querySelectorAll(".fb").forEach(f=>f.className="fb");
+  $("#result").className="";$("#result").innerHTML="";
+  const b=$("#submit");b.disabled=false;b.textContent="הגשה וחישוב ציון";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>

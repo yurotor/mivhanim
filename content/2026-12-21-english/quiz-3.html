@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בוחן (גרסה ג) – אנגלית</title>
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../content.css">
+<script src="../speak.js" defer></script>
+</head>
+<body class="doc" style="--subj:#2563eb">
+<main class="wrap">
+<a class="back" href="../../exam.html?id=2026-12-21-english">→ חזרה למבחן באנגלית</a>
+<section class="hero">
+  <span class="tag">אנגלית · בוחן תרגול</span>
+  <h1>בוחן באנגלית – גרסה ג – גרסה ג</h1>
+  <div class="hero-facts"><span>אוצר מילים (25 מילים + מילים נרדפות), Past Simple (חיובי, שלילי, שאלות כן/לא ו-WH, פעלים חריגים) והבנת הנקרא – Module E</span><span>100 נקודות + 5 בונוס</span></div>
+  <div class="namebox"><label for="name">שם:</label><input type="text" id="name" autocomplete="off"></div>
+</section>
+<nav class="subnav" aria-label="חומרי המבחן"><a href="study.html">📖 עזר ללמידה</a><a href="quiz-1.html" aria-current="page">✏️ בוחן</a><a href="answers.html#v3">✅ תשובות</a></nav>
+<nav class="vernav" aria-label="גרסאות הבוחן"><a href="quiz-1.html" data-v="1">גרסה א</a><a href="quiz-2.html" data-v="2">גרסה ב</a><a href="quiz-3.html" aria-current="page" data-v="3">גרסה ג</a></nav>
+
+<div id="result" aria-live="polite"></div>
+
+<form id="quiz" autocomplete="off">
+<div id="sections"></div>
+
+<div class="actions">
+  <button type="submit" id="submit">הגשה וחישוב ציון</button>
+  <button type="button" id="reset">התחלה מחדש</button>
+</div>
+<p class="note">בשאלות הפתוחות הציון מחושב אוטומטית לפי הרעיונות המרכזיים שמופיעים בתשובה, ולכן הוא משוער. כדאי שמבוגר יעבור על התשובות מול דף התשובות.</p>
+</form>
+</main>
+<script>
+const CFG = {"id":"2026-12-21-english:v3","salt":"2026-12-21-english|v3|","max":100,"sections":[{"type":"mc","title":"חלק א: אוצר מילים","short":"חלק א – אוצר מילים","points":3,"max":15,"sub":"3 נק' לכל שאלה – 15 נק'","items":[{"id":"q1","text":"מה פירוש המילה engineer?","options":["מומחה","מהנדס","המצאה","מקור"],"h":"b752190f30c32a0395c3706b45c20d814f95fd8872e60a0b3d528bc05c305b30"},{"id":"q2","text":"מה פירוש המילה enormous?","options":["עיוור","שגוי","טבעי","עצום"],"h":"8239e37bdbd8a5276c841c47a5438aa82a8f999b3534c6bb952d51aad86b8250"},{"id":"q3","text":"Choose the correct word: We see, hear and smell with our five ___.","options":["senses","sources","secrets","carrots"],"h":"f8fbce75b7f67033c64ff5edffb3eb4ec42fa9c9eb8ce8187804cfb49d37a515"},{"id":"q4","text":"Complete the sentence: He can't see. He is ___.","options":["natural","enormous","blind","incorrect"],"h":"3f9d2c11450bf102fd8b2344151cad027b78180cd04982bd710207d3826b6238"},{"id":"q5","text":"Complete the sentence: I need an ___ – my shirt is not smooth.","options":["insect","iron","expert","invention"],"h":"300152e185b752e64f951f4460ba6274ea833e1556e9aae8133c91162452e1ce"}]},{"type":"match","title":"חלק ב: מילים נרדפות – בחרו מילה נרדפת למילה המודגשת (באותיות גדולות)","short":"חלק ב – מילים נרדפות","points":4,"max":20,"quote":false,"labels":["Synonym:"],"choices":["everyday","extremely","adequate","false","horrible","occur","unkind"],"sub":"4 נק' לכל פריט – 20 נק'","items":[{"id":"m6","text":"The film was VERY BAD. I left after ten minutes.","h":["302d73390a809bf69ac67f831ccdee038b1094de83cd7116b721680f5a67cecd"]},{"id":"m7","text":"Do we have ENOUGH food for everyone?","h":["58a95039abc9b105d704f89ca7c719fc6042492e2193b6f4588fffa29439eaee"]},{"id":"m8","text":"The test was VERY hard.","h":["5bbcfbe9eb263caab31968ec376eb89693623d626e64053b4f74b5635d37c111"]},{"id":"m9","text":"It was an ORDINARY day – nothing special.","h":["936cb0bbe44e0646f900727fd33513945d15c69faeea620b175442eb0c3a5c93"]},{"id":"m10","text":"When did the accident HAPPEN?","h":["02dc9d70a3f52a66f05504fa98be45d2217b6d91600854bb406b7611327d6e14"]}]},{"type":"mc","title":"חלק ג: דקדוק – Past Simple","short":"חלק ג – דקדוק","points":3,"max":15,"sub":"3 נק' לכל שאלה – 15 נק'","items":[{"id":"q11","text":"What is the past form of go?","options":["goed","gone","went","go"],"h":"0ebb3af65d9907e7a9e048eb4ae8b5c64ca4224e9127957cf5f625cf806d935e"},{"id":"q12","text":"What is the past form of think?","options":["thought","thinked","taught","thank"],"h":"966b7de8a031da8014b8b491ab68adf8980966f417e5776a300fdcb9392c5721"},{"id":"q13","text":"Complete: I ___ (not / see) him at the party.","options":["didn't saw","wasn't see","don't saw","didn't see"],"h":"86c7f6c85a58e102ccc18bf1711252eae81e3ab44fd056e5187eb18f1db5b0c5"},{"id":"q14","text":"Complete: ___ they at home last night? – Yes, they were.","options":["Did","Was","Were","Do"],"h":"7d6fc39c3743d964421956cf5e32c51be6741766ab0f1963018a59176d55b73c"},{"id":"q15","text":"Complete: Why ___ she ___ (leave) early?","options":["did … leave","did … left","was … leave","does … left"],"h":"7308e8e3414f0aacb6f0da8566739cca38b579fe5a49f5ae6ba19d681f023f4e"}]},{"type":"mc","title":"חלק ד: הבנת הנקרא – שאלות אמריקאיות","short":"חלק ד – הבנת הנקרא","points":5,"max":30,"sub":"5 נק' לכל שאלה – 30 נק'","items":[{"id":"q16","text":"What do many people assume about carrots?","options":["They are not healthy.","They help you see in the dark.","They were always orange.","Pilots don't like them."],"h":"fab50fcebdbd8f25a4c4a349601bb702343448350eacfb2d74e65d1a6663aa19","fig":"\u003cdiv class=\"box\" dir=\"ltr\" lang=\"en\" style=\"text-align:left;line-height:1.7\">\u003cb>Do Carrots Help You See in the Dark?\u003c/b>\u003cbr>\nMany people assume that eating carrots helps you see in the dark. Where did this idea come from?\u003cbr>\nDuring World War II (1939–1945), British pilots shot down many enemy planes at night. The British had a new technology – radar. Radar uses radio waves to find planes, so the pilots were able to \"see\" them in the dark. But radar was a secret, and the British didn't want the enemy to know about it.\u003cbr>\nSo they told a story: \"Our pilots eat a lot of carrots. That is why they see so well at night!\" Newspapers wrote the story, and many people believed it. Families even grew carrots in their gardens.\u003cbr>\nIn fact, the story is incorrect. Carrots are healthy because they have vitamin A, and your eyes need it. But eating more carrots doesn't give you a \"super\" sense of sight.\u003cbr>\nHere is another surprise: carrots were originally purple or yellow, not orange!\u003c/div>"},{"id":"q17","text":"How did British pilots really find enemy planes at night?","options":["They ate carrots.","They had very good eyes.","They used radar.","They flew in the day."],"h":"c3a6be33daee28a1d4c38598c5fcf927f51ad314d870dac48d2f0f31199dbb6e"},{"id":"q18","text":"Why did the British tell the carrot story?","options":["To keep radar a secret","To sell carrots","To help families","To make pilots healthy"],"h":"64295f64e7019950935a0099939e6a199aab52af2d7072e16837c1eb6ed22a64"},{"id":"q19","text":"What did families do after they read the story?","options":["They stopped eating carrots.","They wrote to newspapers.","They became pilots.","They grew carrots in their gardens."],"h":"071150e8adba0591eb24398526bd2224ba49c5ecfec5ad76c4f6818eb93e8b4c"},{"id":"q20","text":"The word \"incorrect\" in paragraph 4 means –","options":["true","false","healthy","secret"],"h":"12b9dc619d3684bf75afa55bb9ab1aaecc98e464eb899a157505494c92f05561"},{"id":"q21","text":"What is the \"surprise\" at the end of the text?","options":["Carrots have vitamin A.","Carrots are bad for your eyes.","Carrots were originally purple or yellow.","Radar is a kind of carrot."],"h":"5d3e100d6a30397d881e9c36c2b33614db5869a7a601975b0a909fdbf22b1c6d"}]},{"type":"open","title":"חלק ה: הבנת הנקרא – שאלות פתוחות (ענו באנגלית)","short":"חלק ה – שאלות פתוחות","max":20,"sub":"20 נק' + 5 בונוס","items":[{"id":"o22","text":"What is radar and what does it do? (two details)","points":10,"need":2,"bonus":false,"groups":[["44c1b13951aad9068cbe8353474faab84c798808543d9759ca5b1ed439e7b51a","40f8a1b82f7cd70d07a73a76eafdca0a0f0c2455062bf2dbbb55a3e106d3f606","cf520e1bf0d2cf440ebb135ba91b741e64f4406a4c8f3cdfd969ea770239d939"],["b94f79f7c909a62451bb1dfa645cd321ef0576d5c5733059580321ae70b489c4","7a5ac06ff7ebc356743a3b6feebf6453bcc3c70479a082e065a0846f2055582f","df35c4b58ea00c83391e2a210e7bc0bf76ac3313bb81f16152b612e84bae7fc1","6e3d87bd95a79b7ecbe4c55a6c4804def2662aa0e8452dec0247137d400cf1ed"]]},{"id":"o23","text":"Are carrots good for your eyes? Explain according to the text.","points":10,"need":2,"bonus":false,"groups":[["05d5dafb1fb93be3f1cc2b0e9cca6c1ff66a3c7ae19d893279053666ae8adb7c","623f62218972766206c50f97b58688ebc96a591b5412c493b260ee48a4b19d06","d70660c8e13a02c47ba441665e7a66cd5d124871b84e55e19cde1de546e4893f"],["2f073921b8e4b350eebaefdd85edf85032a1bac87b67378fca4728e8d6728d30","f46788a0368cb2a834d0ecaf3a98efc55402949318e8de73f59e2d3989e15687","79a3e4e6d5f22d0332ee1b8cd74d8d194cad1e75ee2d4343b24b321505119dc2"]]},{"id":"o24","text":"Write one sentence with one of these words: assume · design · natural · such as","points":5,"need":2,"bonus":true,"groups":[["cf6800d4a5b3d3d523bce7bc2cf0919354cf0846d8b63297c2447a75ab40f8ac","68d7a3514fe02c831fe7eba70c92d6a9c42bc22be31097dcb2bd77118ebaa83b","9211c9c31cbe28c75360088157e5eda1819faed8edd0dd6ac0d0f5dd303683ff","fa2184b3c92eb40d224b755de75ac448063d9e6c131b19a5dc3afc78e6d39e50"],["b63ec18bb0c936e89f69999cb5fdd8a2b8e07bd6ec9eb536bb0df82295c7d158","ab164a59795c3bb2148d7481a5c6255a6922d89d381974b296710bb6467b5e6f","2ab9330fb246d6489b4edf4abf041bc80aac6fa110dcee68a8c43f9f5373e4d7","7b3ce54e302f24db287f1c61773028a8a4c04b79a0417c7d730ad5269d86b03e","4b1a28643f1a31cb7dde34696cc890bae83bf6025ede8d3009e2650e76ca51fe","9fc394276688dd33ca6cf0189625b74abbe075f6963b7b19c6e5a3e160ba0ac5","6d88654c61766a09360032b89fcb575ed1a82cde28a8ab5b14639bcb5e2982e8","5735eb4158aff5b0c86a42a64b216e3705e25fabc48ee3dfaf20bb89a4d0b767","828391d62fbfa38a62d7de0eef2d2844d6aaee240949dde22f393a6cfd41a9fb","e600d95d950bb1a2d12b07ae537c19293e7c2cafae676d4f6d46e6b3eb251958","79a0833414306490542dd59bf23df5434ad4cc56140e1d828380ea2226142c56"]]}]}]};
+// Practice quiz runtime. Expects a global CFG built by build.mjs.
+// Answers are never in the page: only salted SHA-256 hashes of them.
+const $ = s => document.querySelector(s);
+const enc = new TextEncoder();
+async function h(s){const b=await crypto.subtle.digest("SHA-256",enc.encode(CFG.salt+s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");}
+const LETTERS = "אבגדהוזח";
+const finals = {"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"};
+function norm(w){return w.toLowerCase().replace(/[֑-ׇ]/g,"").replace(/[ךםןףץ]/g,c=>finals[c]);}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+const fmt = n => String(Math.round(n*10)/10);
+
+/* ---------- render ---------- */
+const form = $("#quiz");
+const host = $("#sections");
+let num = 0;
+CFG.sections.forEach(sec => {
+  const h2 = document.createElement("h2");
+  h2.innerHTML = `${esc(sec.title)} <small>(${esc(sec.sub)})</small>`;
+  host.appendChild(h2);
+  const box = document.createElement("div");
+  host.appendChild(box);
+  sec.items.forEach(q => {
+    const d = document.createElement("div"); d.className = "q"; d.dataset.id = q.id;
+    if (sec.type === "mc") {
+      d.innerHTML = `<div class="stem">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>` +
+        q.options.map((o,j)=>`<label class="opt"><input type="radio" name="${q.id}" value="${j}"><span>${LETTERS[j]}. ${esc(o)}</span></label>`).join("") +
+        `<div class="fb"></div>`;
+    } else if (sec.type === "match") {
+      const sel = name => `<select name="${name}"><option value="">— בחרו —</option>${sec.choices.map(p=>`<option>${esc(p)}</option>`).join("")}</select>`;
+      d.innerHTML = `<div class="${sec.quote ? "quote" : "stem"}">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>
+        <div class="qtrow">${sec.labels.map((lab,k)=>`<label>${esc(lab)}${sel(q.id+"_"+k)}</label>`).join("")}</div><div class="fb"></div>`;
+    } else {
+      const label = q.bonus ? "בונוס:" : (++num) + ".";
+      d.innerHTML = `<div class="stem">${label} ${esc(q.text)} <span class="pts">${fmt(q.points)} נק'</span></div><textarea name="${q.id}" placeholder="כתבו כאן את התשובה..."></textarea><div class="fb"></div>`;
+    }
+    if (q.fig) { const f = document.createElement("div"); f.className = "fig"; f.innerHTML = q.fig; d.firstElementChild.after(f); }
+    box.appendChild(d);
+  });
+});
+
+/* ---------- selection highlight + draft save ---------- */
+const KEY = "quiz:" + CFG.id;
+function markSel(){document.querySelectorAll(".opt").forEach(l=>l.classList.toggle("sel",l.querySelector("input").checked));}
+function save(){try{const data={name:$("#name").value};new FormData(form).forEach((v,k)=>data[k]=v);localStorage.setItem(KEY,JSON.stringify(data));}catch(e){}}
+function load(){try{const data=JSON.parse(localStorage.getItem(KEY)||"{}");if(data.name)$("#name").value=data.name;
+  for(const [k,v] of Object.entries(data)){const els=form.elements[k];if(!els)continue;
+    if(els instanceof RadioNodeList){els.forEach(r=>r.checked=(r.value===v));}else els.value=v;}}catch(e){}markSel();}
+form.addEventListener("change",()=>{markSel();save();});
+form.addEventListener("input",save);$("#name").addEventListener("input",save);
+load();
+
+/* ---------- grading ---------- */
+async function wordHashes(text){
+  const out=new Set();
+  const words=norm(text).split(/[^א-תa-z0-9]+/).filter(Boolean);
+  for(const w of words){
+    const vars=new Set([w]);
+    if(w.length>3 && "והבכלמש".includes(w[0])){vars.add(w.slice(1));
+      if(w.length>4 && "הבכלמש".includes(w[1])) vars.add(w.slice(2));}
+    for(const v of vars) for(let k=3;k<=v.length;k++) out.add(v.slice(0,k));
+  }
+  const arr=[...out];const hs=await Promise.all(arr.map(h));return new Set(hs);
+}
+function fb(el,cls,msg){el.className="fb show "+cls;el.textContent=msg;}
+
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const btn=$("#submit");btn.disabled=true;btn.textContent="מחשב...";
+  const scores = CFG.sections.map(()=>0);
+  let bonus=0, bonusMax=0;
+
+  for (const [si, sec] of CFG.sections.entries()) {
+    for (const q of sec.items) {
+      const box=document.querySelector(`.q[data-id="${q.id}"]`);
+      const f=box.querySelector(".fb");
+      if (sec.type === "mc") {
+        const picked=form.elements[q.id].value;
+        let correct=-1;
+        for(let j=0;j<q.options.length;j++) if(await h("mc|"+q.id+"|"+j)===q.h){correct=j;break;}
+        box.querySelectorAll(".opt").forEach((l,j)=>{l.classList.remove("sel");if(j===correct)l.classList.add("right");else if(String(j)===picked)l.classList.add("wrong");});
+        if(picked===String(correct)){scores[si]+=sec.points;fb(f,"ok","נכון! +"+fmt(sec.points));}
+        else fb(f,"bad",(picked===""?"לא נענתה. ":"לא נכון. ")+"התשובה הנכונה: "+LETTERS[correct]);
+      } else if (sec.type === "match") {
+        const per = sec.points / sec.labels.length;
+        let pts=0;const msgs=[];
+        for (const [k,lab] of sec.labels.entries()) {
+          const s=form.elements[q.id+"_"+k];
+          const ok = s.value && (await h("m|"+q.id+"|"+k+"|"+s.value))===q.h[k];
+          s.classList.add(ok?"right":"wrong");
+          if(ok)pts+=per;else{
+            let ans="";for(const p of sec.choices) if((await h("m|"+q.id+"|"+k+"|"+p))===q.h[k]){ans=p;break;}
+            msgs.push(lab.replace(/[?:]\s*$/,"")+": "+ans);
+          }
+        }
+        scores[si]+=pts;
+        fb(f,pts===sec.points?"ok":pts?"mid":"bad",pts===sec.points?"מצוין! +"+fmt(pts):`+${fmt(pts)}. התשובה הנכונה – `+msgs.join(", "));
+      } else {
+        if (q.bonus) bonusMax += q.points;
+        const txt=form.elements[q.id].value.trim();
+        if(!txt){fb(f,"bad","לא נענתה. 0 נק'");continue;}
+        const hs=await wordHashes(txt);
+        let hit=0;for(const g of q.groups) if(g.some(x=>hs.has(x))) hit++;
+        const got=Math.min(hit,q.need);
+        const pts=Math.round(q.points*got/q.need);
+        if(q.bonus)bonus+=pts;else scores[si]+=pts;
+        fb(f,pts===q.points?"ok":pts?"mid":"bad",`זוהו ${got} מתוך ${q.need} רעיונות מרכזיים · ציון משוער: ${pts}/${q.points}`);
+      }
+    }
+  }
+
+  const total=Math.round(scores.reduce((a,b)=>a+b,0));
+  const name=$("#name").value.trim();
+  const r=$("#result");
+  const pct = total / CFG.max;
+  r.innerHTML=`<div>${name?esc(name)+", ":""}הציון שלך:</div>
+    <div class="grade">${total}${bonus?` <span style="font-size:1.4rem">+ ${bonus} בונוס</span>`:""}</div>
+    <table>
+      ${CFG.sections.map((s,i)=>`<tr><td>${esc(s.short)}${s.type==="open"?" (משוער)":""}</td><td>${fmt(scores[i])} / ${fmt(s.max)}</td></tr>`).join("")}
+      ${bonusMax?`<tr><td>בונוס</td><td>${bonus} / ${bonusMax}</td></tr>`:""}
+    </table>
+    <p class="note">${pct>=.9?"כל הכבוד! 🌟":pct>=.75?"יפה מאוד! כדאי לחזור על מה שפספסת.":"כדאי לחזור על דף ההסברים ולנסות שוב."}</p>`;
+  r.classList.add("show");
+  form.querySelectorAll("input,select,textarea").forEach(x=>x.disabled=true);
+  btn.textContent="הוגש";
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+$("#reset").addEventListener("click",()=>{
+  try{localStorage.removeItem(KEY);}catch(e){}
+  HTMLFormElement.prototype.reset.call(form);
+  form.querySelectorAll("input,select,textarea").forEach(x=>{x.disabled=false;x.classList.remove("right","wrong");});
+  document.querySelectorAll(".opt").forEach(l=>l.classList.remove("right","wrong","sel"));
+  document.querySelectorAll(".fb").forEach(f=>f.className="fb");
+  $("#result").className="";$("#result").innerHTML="";
+  const b=$("#submit");b.disabled=false;b.textContent="הגשה וחישוב ציון";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>

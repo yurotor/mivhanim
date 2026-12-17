@@ -43,7 +43,7 @@ window.EVENTS = [
   { id: "2026-12-06-hanukkah",   date: "2026-12-06", endDate: "2026-12-12", days: "א'–ה'", type: "holiday", title: "חופשת חנוכה" },
   { id: "2026-12-15-arabic",     date: "2026-12-15", type: "alt",   subject: "arabic",     title: "הערכה חלופית שכבתית – ערבית",       hours: "שעה 5",    hasContent: true },
   { id: "2026-12-17-literature", date: "2026-12-17", type: "exam",  subject: "literature", title: "מבחן שכבתי בספרות",                 hours: "שעות 1+2", hasContent: true },
-  { id: "2026-12-21-english",    date: "2026-12-21", type: "exam",  subject: "english",    title: "מבחן שכבתי באנגלית",                hours: "שעות 1+2", hasContent: false },
+  { id: "2026-12-21-english",    date: "2026-12-21", type: "exam",  subject: "english",    title: "מבחן שכבתי באנגלית",                hours: "שעות 1+2", hasContent: true },
   { id: "2026-12-24-lashon",     date: "2026-12-24", type: "exam",  subject: "lashon",     title: "מבחן שכבתי בלשון",                  hours: "שעות 1+2", hasContent: false,
     note: "בלוח המקורי מופיע יום ג', אבל 24/12 הוא יום ה' – כדאי לוודא מול המורה" },
   { id: "2026-12-29-science",    date: "2026-12-29", type: "exam",  subject: "science",    title: "מבחן שכבתי במדעים",                 hours: "שעות 3+4", hasContent: false },
