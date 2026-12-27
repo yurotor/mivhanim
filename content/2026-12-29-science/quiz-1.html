@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בוחן (גרסה א) – מדעים</title>
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../content.css">
+</head>
+<body class="doc" style="--subj:#059669">
+<main class="wrap">
+<a class="back" href="../../exam.html?id=2026-12-29-science">→ חזרה למבחן במדעים</a>
+<section class="hero">
+  <span class="tag">מדעים · בוחן תרגול</span>
+  <h1>בוחן בכימיה – גרסה א – גרסה א</h1>
+  <div class="hero-facts"><span>כימיה: יסודות ותרכובות, נוסחאות כימיות, שינוי פיזיקלי ותהליך כימי, 5 ניסויים וחוק שימור המסה</span><span>100 נקודות + 5 בונוס</span></div>
+  <div class="namebox"><label for="name">שם:</label><input type="text" id="name" autocomplete="off"></div>
+</section>
+<nav class="subnav" aria-label="חומרי המבחן"><a href="study.html">📖 עזר ללמידה</a><a href="quiz-1.html" aria-current="page">✏️ בוחן</a><a href="answers.html#v1">✅ תשובות</a></nav>
+<nav class="vernav" aria-label="גרסאות הבוחן"><a href="quiz-1.html" aria-current="page" data-v="1">גרסה א</a><a href="quiz-2.html" data-v="2">גרסה ב</a><a href="quiz-3.html" data-v="3">גרסה ג</a></nav>
+
+<div id="result" aria-live="polite"></div>
+
+<form id="quiz" autocomplete="off">
+<div id="sections"></div>
+
+<div class="actions">
+  <button type="submit" id="submit">הגשה וחישוב ציון</button>
+  <button type="button" id="reset">התחלה מחדש</button>
+</div>
+<p class="note">בשאלות הפתוחות הציון מחושב אוטומטית לפי הרעיונות המרכזיים שמופיעים בתשובה, ולכן הוא משוער. כדאי שמבוגר יעבור על התשובות מול דף התשובות.</p>
+</form>
+</main>
+<script>
+const CFG = {"id":"2026-12-29-science:v1","salt":"2026-12-29-science|v1|","max":100,"sections":[{"type":"mc","title":"חלק א: שאלות אמריקאיות","short":"חלק א – אמריקאיות","points":5,"max":40,"sub":"5 נק' לכל שאלה – 40 נק'","items":[{"id":"q1","text":"איזה מהחומרים הבאים הוא תרכובת?","options":["Cu","H₂O","H₂","O₂"],"h":"8ea6a63b3d793bb5ee52c4751c273f141eeb9a482b910b95c8a883145c85ac47"},{"id":"q2","text":"כמה אטומי חמצן יש במולקולת CO₂?","options":["0","3","1","2"],"h":"b7c4743ffb1f1014021d3cfa2f0ab6f47f7c2d3c66d00981d18522b2ac43e336"},{"id":"q3","text":"מה מציין המספר 3 בביטוי 3H₂O?","options":["מים במצב גז","שלושה אטומי מימן","שלושה אטומי חמצן","שלוש מולקולות מים"],"h":"3a8e9416074c6113e199313faefa871d40e762e58945ede9f1c34e2bb9dfda65"},{"id":"q4","text":"איזו מהבאות היא תכונה כימית?","options":["מוליכות חשמלית","מצב צבירה","יכולת החלדה","צבע"],"h":"76d31c83a47c1698530c4f36bf84821289641a30c7c8f498c98095501a423c2d"},{"id":"q5","text":"מה צבע התרכובת שנוצרה בחימום נחושת וגופרית?","options":["צהוב","חום־אדמדם","שחור","לבן"],"h":"c5742d19ee4a29c9a4ebab5d7c2b1bb0917b666d16613146424377e5a6e9f2d8"},{"id":"q6","text":"באלקטרוליזה של מים, איזה גז נוצר באלקטרודה השלילית?","options":["חמצן","פחמן דו־חמצני","כלור","מימן"],"h":"f2e9524327bdde8a8663dac8bd7fc9e3486311b3e0d84838919d6b82308e414a"},{"id":"q7","text":"מה נשאר במבחנה לאחר חימום סוכר?","options":["גז כלור","מוצק שחור העשיר בפחמן","מוצק לבן","נחושת חום־אדמדמה"],"h":"d106652e00c306231d6477406db77c1764f60872f0b733240493f2664dd63c25"},{"id":"q8","text":"12 גרם מגנזיום הגיבו עם 8 גרם חמצן במערכת סגורה. כמה מגנזיום חמצני נוצר?","options":["96 גרם","4 גרם","8 גרם","20 גרם"],"h":"66e78b97b28fc78d3183d6c58bc3c9fa5ccdd169f9ae7a459801800fa8a84784"}]},{"type":"match","title":"חלק ב: שינוי פיזיקלי או תהליך כימי?","short":"חלק ב – התאמה","points":4,"max":16,"quote":false,"labels":["סוג השינוי:"],"choices":["תהליך כימי","שינוי פיזיקלי"],"sub":"4 נק' לכל פריט – 16 נק'","items":[{"id":"m9","text":"קרח נמס","h":["d3b93cf44cfd38caace1e5ae3c19cbae0b2b3590eb1d901bbe3a82911716e610"]},{"id":"m10","text":"שריפת עץ","h":["51e1e7022ad981e27586d0dae8ae014058594ccefc2801156db2ad85f9defdc6"]},{"id":"m11","text":"חיתוך נייר","h":["c84bbc2e34ce584a478b093cea845144fb077b3ce615b36043a1f13efcf49243"]},{"id":"m12","text":"החלדת ברזל","h":["8e61bec4eb27df2ef67f12d16f91cd138f0fbfb29ddb71a067952e3691f34279"]}]},{"type":"open","title":"חלק ג: שאלות פתוחות","short":"חלק ג – פתוחות","max":44,"sub":"44 נק' + 5 בונוס","items":[{"id":"o13","text":"מהו ההבדל בין יסוד לתרכובת? תנו דוגמה לכל אחד.","points":10,"need":4,"bonus":false,"groups":[["66f390a717a2772bac0862d22b20e9b07c54291c555f4b126ed31e881ea2f20e","e09a7de5f7860d49f86d7fe283554f74649cbdc22eb468c085edb146ad8b7e34"],["319f76e588bd1c3a500e9844e1a160bea7c35476ed2712ed2e487cb99aa7f79c","411f5aa57f5ce8ac0b65a3dd3d320c2399b79495015040af7992743303971809","34400a48014b0315c88c6ab419b0a59626a6e8c541eb18f665d6ba444a6b221f","1c7ed715010e4f9ef9070395874b5168f213aecdbec9202b86681a10b209a5d2"],["4dcfa5ca331df3b971d63e67d266dfccb64bffb736759678ae87ed93a105dbd7","45109d11166a4cbe2cda1a5f2067f8c4ac28ec72d44049ac6aeca7961486e2b5","4709c1e6552599e8f46d091dbba1a47fa4c8b4e82de64331dac8d80b582ba38e","22adf4667cccc9973c5fecad43714662a446d47b4dd82d0f52ffc84037247897"],["d266adf57f9c90cb3513e966e9e41c265a4ce88b5f487fc76235d809e4c391e1","3eaa91429fec42a711ecfd9dcc0a7af90eeb871f7e3fa70ea9e665d998d06d47","8654b5905fa4ae9a3c0a3afbc758a219b1ecbf4ee36f04270f837ee152e863f3","58f4a7de02fccc89a6d3d409bbfbae9677d311ade185ffbd208ea1465bd31d0c","1f4b1079ef1f04d64fc4b2341b2047ddc46bfb6056271e11d82309668cd473d6","0d0e97c4bd5953392ec384336649a2fc0f97605a43ec481759101473d16c8533","d5d26897c89142a8ebf9858bc03d997ca2a39278674bc15d4ccb7b1ba652a0c9"]]},{"id":"o14","text":"תארו את ניסוי בעירת המגנזיום: מה המגיבים, מה התוצר ומה נצפה?","points":10,"need":4,"bonus":false,"groups":[["6ae2406e4396418d2dc8ff9f3346e558f63d714036badc0bb3bd2781942c74cc"],["58f4a7de02fccc89a6d3d409bbfbae9677d311ade185ffbd208ea1465bd31d0c"],["26ba8edd1702594ac7919ad0383c884b7e1ae1d1105a3003603cee3ecfe99607","d2f68792b6abd7fcaddf472c1e95ac2f1c762465c231587223bb07d0c139301d"],["9fc74f5017a583597dd06ab2692ea582b0bdf5a17a687e5cc90b9f8c3430f856","38bfc63aaa69db9509c81047d9a6ec3ecc5e1d8a50679b3d1e81f74502ba877d","f88094860952e7a62eea3a6aa617217a09ae617fe1b76475c45d8fff9fc1c5a9","a969d97053672e2d9813462806595ac99f18cceee0003cc64634a91696023e37"]]},{"id":"o15","text":"כיצד מזהים את הגזים מימן וחמצן שנוצרים באלקטרוליזה של מים?","points":8,"need":2,"bonus":false,"groups":[["0ca2ef10462f2c9d0fae5871e127b59141264317244512ffdf0bacffd8498a4f","10f9d01c9e62867c7a477106673eae62736e4bd01d00d47aaaeaabe33537f193","df82ce14ff45b5e306f73b654af22a27e0a4f88bad4fda14d4096194df8a46a2"],["7133f0979ccb30d470b06a30410910f63ae2b72c51d9450e38216c4e4052ed8f","c5059d978759a1e9a361a36abb4213b9d9d41378809371cb7f117453915105ed","8dc802e6db7e4bf5578ae7d9b5beffc884edba9fba0bda195a42ce5f4a468ce5","de13d5c7b2dd82bb73db7627514bee8a881adde22b53540d70d76cabde5aa4cd","c359c26de77e66fa60eedf5ec91c27ed34f761e77359c76e1f06184097c07b44"]]},{"id":"o16","text":"מה קובע חוק שימור המסה, ומדוע הוא מתקיים?","points":8,"need":2,"bonus":false,"groups":[["07e6c5612432720c4541319f64e0b88fe8789bc2f481498e0b30595d759eba74","e5ef16d752faf50bc3ea06beccbc7084c21fdcd27c3d91f6079f55c00aee9b2d","ea0fc7cdcf06a6dc591f2e267e43b86d49f738fd549e3a8300470b7d94cf0e55","cb6716723e185043b7f4cc7b422a909bc7694e6093829687519590bc73c3ffad"],["4250c1d5d4e13386fb017f833591571c19b73a76e0cf810739669858e9e229cb","b6cb34669a2dd30064f577e0ad301f53fd2fbe8de0bd7aee5a84d12b92dbaa36","9395080890f514d381205192485e3e6e07f78e1ea61be630ef0b7f0851b1391e","12432325db6900091df6ebc0751c823913328283c5dd33402cfedad9ae7b2764"]]},{"id":"o17","text":"הסבירו מהו שינוי פיזיקלי ומהו תהליך כימי, ותנו דוגמה לכל אחד.","points":8,"need":3,"bonus":false,"groups":[["03504c96ff21965d2b2c9025c749c92c02898f6e93c090ac4725996a359e1cfc","8096dd1402d3d06e3b47c8fd7199b66c081995951c9bd36516dbc80785a9d6a8","612bdaa5a1d7826003e3ff603c62693e7f76629544d9a935e7487086b092b5bf","4c2019651d96871683f7e013919c2edd082433c70192e1ec5ec77281a0cbadac"],["c3db73fabdeee6e40a41974c5a6821f90d8675873cdfb9b1cae0181faea403ab","1fe69d16dd3c7032020acf1c070b02cde4ef74418706cd71a2f43a62a06fa5a1"],["c8ef1261373fa2c9d9b33e443bfa10ff1e58ee42668e25b988061109eab7f085","b8749ee6014f74100bb94342cb5f02130cbbc26a4907205c91eda9bdc01809d0","f2cd36a561d6c6e72c083a3a98879f4a0ae572be1c7bd8d14e019223f3f92afd","514dc92e1c94aaeb5afc2810569aebaef6d9531d4bd766be4e8d64d67279f00e","751ad8c55b0ffbac570af548a1aafea07064932a267af4608628c9286ccec46c","aaa53069d3893591483fe0b4870bfb020195328b2381d031abfda92f62d3b67f","d00c9c5cfb7e46fd3c8437b92d13731814221ffffc07918d64f6183bb59ca2db","8b00cc535629e59b387ff1fc4425734d426044e8d1ab210149f2824fc09401aa","46e685f5be57c8641e125b2161ce899d0d242d369562e245dc6530b8f943730d","ed3b8e0541b3deedb42395686ef054a8ff051a00bdd2688b2bf3d41676529902"]]},{"id":"o18","text":"למה באלקטרוליזה של מים נפח המימן גדול פי 2 מנפח החמצן?","points":5,"need":2,"bonus":true,"groups":[["411f5aa57f5ce8ac0b65a3dd3d320c2399b79495015040af7992743303971809","319f76e588bd1c3a500e9844e1a160bea7c35476ed2712ed2e487cb99aa7f79c","241601a5a5c3133d7705d271cee28b46e559e1a4c6fc7362b12f77f9bf10a5ae","d15a6dfe3a667b0dfec214bb02982fffc15beac365d2aed384657f30d042a25d","3213020c1f5c39e59346c32b5a804629e7143236c83f879fc5777e08ff55e3ac"],["587e06379d30f47eb7e9cbd71608560494afbf95c472f6d83957adc3f29caa11","3eaa91429fec42a711ecfd9dcc0a7af90eeb871f7e3fa70ea9e665d998d06d47","d266adf57f9c90cb3513e966e9e41c265a4ce88b5f487fc76235d809e4c391e1","8871610f0d2f57d5d4083f49c8082126aa098e067d5e04880e4089d0ab8b95bc"]]}]}]};
+// Practice quiz runtime. Expects a global CFG built by build.mjs.
+// Answers are never in the page: only salted SHA-256 hashes of them.
+const $ = s => document.querySelector(s);
+const enc = new TextEncoder();
+async function h(s){const b=await crypto.subtle.digest("SHA-256",enc.encode(CFG.salt+s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");}
+const LETTERS = "אבגדהוזח";
+const finals = {"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"};
+function norm(w){return w.toLowerCase().replace(/[֑-ׇ]/g,"").replace(/[ךםןףץ]/g,c=>finals[c]);}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+const fmt = n => String(Math.round(n*10)/10);
+
+/* ---------- render ---------- */
+const form = $("#quiz");
+const host = $("#sections");
+let num = 0;
+CFG.sections.forEach(sec => {
+  const h2 = document.createElement("h2");
+  h2.innerHTML = `${esc(sec.title)} <small>(${esc(sec.sub)})</small>`;
+  host.appendChild(h2);
+  const box = document.createElement("div");
+  host.appendChild(box);
+  sec.items.forEach(q => {
+    const d = document.createElement("div"); d.className = "q"; d.dataset.id = q.id;
+    if (sec.type === "mc") {
+      d.innerHTML = `<div class="stem">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>` +
+        q.options.map((o,j)=>`<label class="opt"><input type="radio" name="${q.id}" value="${j}"><span>${LETTERS[j]}. ${esc(o)}</span></label>`).join("") +
+        `<div class="fb"></div>`;
+    } else if (sec.type === "match") {
+      const sel = name => `<select name="${name}"><option value="">— בחרו —</option>${sec.choices.map(p=>`<option>${esc(p)}</option>`).join("")}</select>`;
+      d.innerHTML = `<div class="${sec.quote ? "quote" : "stem"}">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>
+        <div class="qtrow">${sec.labels.map((lab,k)=>`<label>${esc(lab)}${sel(q.id+"_"+k)}</label>`).join("")}</div><div class="fb"></div>`;
+    } else {
+      const label = q.bonus ? "בונוס:" : (++num) + ".";
+      d.innerHTML = `<div class="stem">${label} ${esc(q.text)} <span class="pts">${fmt(q.points)} נק'</span></div><textarea name="${q.id}" placeholder="כתבו כאן את התשובה..."></textarea><div class="fb"></div>`;
+    }
+    if (q.fig) { const f = document.createElement("div"); f.className = "fig"; f.innerHTML = q.fig; d.firstElementChild.after(f); }
+    box.appendChild(d);
+  });
+});
+
+/* ---------- selection highlight + draft save ---------- */
+const KEY = "quiz:" + CFG.id;
+function markSel(){document.querySelectorAll(".opt").forEach(l=>l.classList.toggle("sel",l.querySelector("input").checked));}
+function save(){try{const data={name:$("#name").value};new FormData(form).forEach((v,k)=>data[k]=v);localStorage.setItem(KEY,JSON.stringify(data));}catch(e){}}
+function load(){try{const data=JSON.parse(localStorage.getItem(KEY)||"{}");if(data.name)$("#name").value=data.name;
+  for(const [k,v] of Object.entries(data)){const els=form.elements[k];if(!els)continue;
+    if(els instanceof RadioNodeList){els.forEach(r=>r.checked=(r.value===v));}else els.value=v;}}catch(e){}markSel();}
+form.addEventListener("change",()=>{markSel();save();});
+form.addEventListener("input",save);$("#name").addEventListener("input",save);
+load();
+
+/* ---------- grading ---------- */
+async function wordHashes(text){
+  const out=new Set();
+  const words=norm(text).split(/[^א-תa-z0-9]+/).filter(Boolean);
+  for(const w of words){
+    const vars=new Set([w]);
+    if(w.length>3 && "והבכלמש".includes(w[0])){vars.add(w.slice(1));
+      if(w.length>4 && "הבכלמש".includes(w[1])) vars.add(w.slice(2));}
+    for(const v of vars) for(let k=3;k<=v.length;k++) out.add(v.slice(0,k));
+  }
+  const arr=[...out];const hs=await Promise.all(arr.map(h));return new Set(hs);
+}
+function fb(el,cls,msg){el.className="fb show "+cls;el.textContent=msg;}
+
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const btn=$("#submit");btn.disabled=true;btn.textContent="מחשב...";
+  const scores = CFG.sections.map(()=>0);
+  let bonus=0, bonusMax=0;
+
+  for (const [si, sec] of CFG.sections.entries()) {
+    for (const q of sec.items) {
+      const box=document.querySelector(`.q[data-id="${q.id}"]`);
+      const f=box.querySelector(".fb");
+      if (sec.type === "mc") {
+        const picked=form.elements[q.id].value;
+        let correct=-1;
+        for(let j=0;j<q.options.length;j++) if(await h("mc|"+q.id+"|"+j)===q.h){correct=j;break;}
+        box.querySelectorAll(".opt").forEach((l,j)=>{l.classList.remove("sel");if(j===correct)l.classList.add("right");else if(String(j)===picked)l.classList.add("wrong");});
+        if(picked===String(correct)){scores[si]+=sec.points;fb(f,"ok","נכון! +"+fmt(sec.points));}
+        else fb(f,"bad",(picked===""?"לא נענתה. ":"לא נכון. ")+"התשובה הנכונה: "+LETTERS[correct]);
+      } else if (sec.type === "match") {
+        const per = sec.points / sec.labels.length;
+        let pts=0;const msgs=[];
+        for (const [k,lab] of sec.labels.entries()) {
+          const s=form.elements[q.id+"_"+k];
+          const ok = s.value && (await h("m|"+q.id+"|"+k+"|"+s.value))===q.h[k];
+          s.classList.add(ok?"right":"wrong");
+          if(ok)pts+=per;else{
+            let ans="";for(const p of sec.choices) if((await h("m|"+q.id+"|"+k+"|"+p))===q.h[k]){ans=p;break;}
+            msgs.push(lab.replace(/[?:]\s*$/,"")+": "+ans);
+          }
+        }
+        scores[si]+=pts;
+        fb(f,pts===sec.points?"ok":pts?"mid":"bad",pts===sec.points?"מצוין! +"+fmt(pts):`+${fmt(pts)}. התשובה הנכונה – `+msgs.join(", "));
+      } else {
+        if (q.bonus) bonusMax += q.points;
+        const txt=form.elements[q.id].value.trim();
+        if(!txt){fb(f,"bad","לא נענתה. 0 נק'");continue;}
+        const hs=await wordHashes(txt);
+        let hit=0;for(const g of q.groups) if(g.some(x=>hs.has(x))) hit++;
+        const got=Math.min(hit,q.need);
+        const pts=Math.round(q.points*got/q.need);
+        if(q.bonus)bonus+=pts;else scores[si]+=pts;
+        fb(f,pts===q.points?"ok":pts?"mid":"bad",`זוהו ${got} מתוך ${q.need} רעיונות מרכזיים · ציון משוער: ${pts}/${q.points}`);
+      }
+    }
+  }
+
+  const total=Math.round(scores.reduce((a,b)=>a+b,0));
+  const name=$("#name").value.trim();
+  const r=$("#result");
+  const pct = total / CFG.max;
+  r.innerHTML=`<div>${name?esc(name)+", ":""}הציון שלך:</div>
+    <div class="grade">${total}${bonus?` <span style="font-size:1.4rem">+ ${bonus} בונוס</span>`:""}</div>
+    <table>
+      ${CFG.sections.map((s,i)=>`<tr><td>${esc(s.short)}${s.type==="open"?" (משוער)":""}</td><td>${fmt(scores[i])} / ${fmt(s.max)}</td></tr>`).join("")}
+      ${bonusMax?`<tr><td>בונוס</td><td>${bonus} / ${bonusMax}</td></tr>`:""}
+    </table>
+    <p class="note">${pct>=.9?"כל הכבוד! 🌟":pct>=.75?"יפה מאוד! כדאי לחזור על מה שפספסת.":"כדאי לחזור על דף ההסברים ולנסות שוב."}</p>`;
+  r.classList.add("show");
+  form.querySelectorAll("input,select,textarea").forEach(x=>x.disabled=true);
+  btn.textContent="הוגש";
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+$("#reset").addEventListener("click",()=>{
+  try{localStorage.removeItem(KEY);}catch(e){}
+  HTMLFormElement.prototype.reset.call(form);
+  form.querySelectorAll("input,select,textarea").forEach(x=>{x.disabled=false;x.classList.remove("right","wrong");});
+  document.querySelectorAll(".opt").forEach(l=>l.classList.remove("right","wrong","sel"));
+  document.querySelectorAll(".fb").forEach(f=>f.className="fb");
+  $("#result").className="";$("#result").innerHTML="";
+  const b=$("#submit");b.disabled=false;b.textContent="הגשה וחישוב ציון";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>
