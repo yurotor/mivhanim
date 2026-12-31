@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בוחן (גרסה א) – תנ&quot;ך</title>
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../content.css">
+</head>
+<body class="doc" style="--subj:#65a30d">
+<main class="wrap">
+<a class="back" href="../../exam.html?id=2027-01-03-tanach">→ חזרה למבחן בתנ&quot;ך</a>
+<section class="hero">
+  <span class="tag">תנ&quot;ך · בוחן תרגול</span>
+  <h1>בוחן במלכים א פרקים א–ב – גרסה א – גרסה א</h1>
+  <div class="hero-facts"><span>מלכים א פרקים א–ב: אבישג השונמית, תכנית נתן ובת שבע, המלכת שלמה, צוואת דוד, בקשת אדוניה, גירוש אביתר, מות יואב ומות שמעי</span><span>100 נקודות + 6 בונוס</span></div>
+  <div class="namebox"><label for="name">שם:</label><input type="text" id="name" autocomplete="off"></div>
+</section>
+<nav class="subnav" aria-label="חומרי המבחן"><a href="study.html">📖 עזר ללמידה</a><a href="quiz-1.html" aria-current="page">✏️ בוחן</a><a href="answers.html#v1">✅ תשובות</a></nav>
+<nav class="vernav" aria-label="גרסאות הבוחן"><a href="quiz-1.html" aria-current="page" data-v="1">גרסה א</a><a href="quiz-2.html" data-v="2">גרסה ב</a><a href="quiz-3.html" data-v="3">גרסה ג</a></nav>
+
+<div id="result" aria-live="polite"></div>
+
+<form id="quiz" autocomplete="off">
+<div id="sections"></div>
+
+<div class="actions">
+  <button type="submit" id="submit">הגשה וחישוב ציון</button>
+  <button type="button" id="reset">התחלה מחדש</button>
+</div>
+<p class="note">בשאלות הפתוחות הציון מחושב אוטומטית לפי הרעיונות המרכזיים שמופיעים בתשובה, ולכן הוא משוער. כדאי שמבוגר יעבור על התשובות מול דף התשובות.</p>
+</form>
+</main>
+<script>
+const CFG = {"id":"2027-01-03-tanach:v1","salt":"2027-01-03-tanach|v1|","max":100,"sections":[{"type":"mc","title":"חלק א: שאלות אמריקאיות","short":"חלק א – אמריקאיות","points":5,"max":40,"sub":"5 נק' לכל שאלה – 40 נק'","items":[{"id":"q1","text":"מה מתואר בפסוק הראשון של מלכים א?","options":["דוד זקן ומכסים אותו בבגדים ולא חם לו","דוד יוצא למלחמה בפלשתים","שלמה בונה את המקדש","אדוניה בורח לגת"],"h":"50e2bc95fc1d0af0d1ade4172b49923e8304a45f0d56968dc4523a8415068d63"},{"id":"q2","text":"מה הייתה המטרה של הבאת אבישג השונמית לדוד?","options":["להיות מלכה","לשרת את המלך ולחמם אותו","לרגל אחרי אדוניה","לשכנע את דוד להמליך את שלמה"],"h":"d26fbcd05ceaa12418882da72708d6a5244a8728804a33bffb27f36af91bc41d"},{"id":"q3","text":"מי מהבאים תמכו באדוניה?","options":["צדוק ונתן","בניהו והגיבורים","יואב ואביתר","שמעי ורעי"],"h":"f9edd209e75185db5db6512af9d6dca8bcabdb4ee1777e63b665617e6662e0c8"},{"id":"q4","text":"מה היה תפקידו של נתן הנביא בתכנית שהציע לבת שבע?","options":["למשוח את שלמה לבדו","להיכנס אחריה ולאשר את דבריה","לקרוא לאבישג","לדבר עם אדוניה"],"h":"48ab0238de6ddef7bd56b4439c2976523da4317ce9c5576ec1070242888de1cd"},{"id":"q5","text":"לאן הורידו את שלמה כדי למשוח אותו?","options":["לעין רוגל","לחברון","לענתות","לגיחון"],"h":"54dc530717dac207826eee1153e7837992a45e4c3d8cb479c9ed6adaf249b6b0"},{"id":"q6","text":"את מי הרג יואב לפי צוואת דוד?","options":["את אבנר ועמשא","את אבשלום ואמנון","את אוריה ואחיתופל","את שאול ויונתן"],"h":"dea4af0fcd2b667bcb944bfb3825b7167cc0f6ef3424223f93e8e9eae03b6fc4"},{"id":"q7","text":"לאן גירש שלמה את אביתר?","options":["לגת","לענתות","לשילה","למחנים"],"h":"89c26a3d297a47445153dd1d334b95ef144d0283ea3348664b56cf225c57c741"},{"id":"q8","text":"מה היה התנאי ששלמה הציב לשמעי?","options":["לא להתחתן","לא לבקר את אדוניה","לא לצאת מירושלים ולא לעבור את נחל קדרון","להחזיר את עבדיו"],"h":"0d2eb82ac185d5722ece5cd7339ffd5753f8ec33cd8850362a7630e766ba619e"}]},{"type":"match","title":"חלק ב: מי אמר למי?","short":"חלק ב – מי אמר למי","points":4,"max":16,"quote":true,"labels":["מי אמר?","למי?"],"choices":["דוד","שלמה","בת שבע","נתן","אדוניה","יואב","בניהו","שמעי"],"sub":"4 נק' לכל פריט – 16 נק'","items":[{"id":"m9","text":"\"ומלטי את נפשך ואת נפש בנך שלמה\"","h":["03e9c4e1ff7d6b9df006bed12b8cc4acc474e163e4426ded04829d497afa0186","4bc2113842b7f24a215bc07b221615c2db89bb28161ad19ce94611907fca5aa5"]},{"id":"m10","text":"\"השלום באך?\"","h":["514f32611bdd75b8f72679112681916092088e9cc234ebf340ef48feb5f1c03f","65ba2634e0247d888c6c4a09733d9991aa6434ef2a20ae623fa3c443c784581e"]},{"id":"m11","text":"\"לא כי פה אמות\"","h":["19fab40d7729e3c84c970149ace67564d9e98b25f3c5196e54cd50b9c9bab893","0c828f999987f90fa323a0881540243611500e2829dbf71a23cdf5e05599543a"]},{"id":"m12","text":"\"וחזקת והיית לאיש\"","h":["0431622663aeb3df39aa41ecf8f2e6ddf62e746eba0c0eb70e599315346a7048","c8b64f55bcb56944d2eadd4d5d3ac0d384caa40d231fe78d44b343a852d7d822"]}]},{"type":"open","title":"חלק ג: שאלות פתוחות","short":"חלק ג – פתוחות","max":44,"sub":"44 נק' + 6 בונוס","items":[{"id":"o13","text":"תארו שתי סיבות מהפרק שבגללן היה צריך להכריע מי ימלוך אחרי דוד.","points":10,"need":2,"bonus":false,"groups":[["023ee43217bca86f0224bfb72666056c66e51f0141d3057965426af61b61c1c9","c0628e72b1d55038e918155fa6a83e7c22ec30c8e5d4fcb0750e76ab98eba51e","7290db40b60737ef2fd3575388233d1e9350011b71db0349a92ff5073aa12945","be132e334af78a00b1f561f556182737b1b61fd08c69161101d3e675883d3103","79f3349a06dafb004cbcaeb3e25b23a5bca425ffda340599a0b8bf6584e9b6da"],["30115f64ae63ca7ded65afa2099691da4e70c5fc78c9c82ddfe20e8fb279df12","b6dda9a2e9b19bc82dfcbdf086a7ded05a288bcbebb8ef284715da05e2c2e499","88ef83d391bd3b9a50d746b7475a211b8b261dbb19ed027d30b2f5bcd481a8f5","d344637a1da3d1899a3cdb54c468466089f6960fc1699ec04e5e57770637b1f7"],["dfc5505d76a897c7423f9d3fbf489bb51dbdc03f86b1ca11ded9b3274bcd3185","cbac44f6b5721aaeb4e32356f2e148ffea598c2d15d254a5254d5a94f6f06379","dad6f0d127c06ae029dfed11c78bc2882d109360f32b216ae26b43b70616668a","0b29b312b0dd146acaf4213b85af3d7b676d32df1ab33d9716038292bbcd5641"]]},{"id":"o14","text":"תארו את שלבי התכנית של נתן ובת שבע, והסבירו מדוע היא חכמה.","points":10,"need":3,"bonus":false,"groups":[["289a2519edf88bef093bf19d227fb280d09f8647fe2f435a4909660d440cba4b","2d44209c5bf8e0f889eadbf3fa301c7b3491cb5d689bdd4367e3baf48a19df38","73e294442c47145ee4b7c634494b88e6304c3c5b93e8988f3dfb7c5ea43b246a"],["30115f64ae63ca7ded65afa2099691da4e70c5fc78c9c82ddfe20e8fb279df12","df0f767482c0c8bc2f1e34ef17b93d33871b6b0ac21315725dbe480ea7724a1b"],["d95ab417d8e3d2bc8d5ccd6d5d61d9366949a8265ab25664839e9813d74bf0db","ba32b80a28df03f7f6940a92e9763ffffffebfe23f54c218c9e2f0066bbbd28b","765f272fd73cd7d8b332438921ac519b22a92431b5e1995d63a75569005c5932","e72d5a2ede2e69e4d7025c0fad9d682dd879f462a4ea2224a53e97fbf0c99281","41151091fe897fd38ea92490b910ff846f388281a2ad7ac2309f7fee7db9e737"],["30cf1c244c7420f05cd58357a9d8b1f239a7a1273058033fe30bd48ea536d090","316ac28ade7fe8208f30a0cb728252829cb74f3c60c39d76b0bb53e86752c17e","d1f4741d1d60f5cf58d505c980902bb2fa5923bceea82c400d8995be7e0618db","ef439f98b64c39b1142da1f933c9c66a05aed8794d8fbbdf12846de1ca98821c","a168c578ec85c9dc34dd5ea0895e5b83e5947fa89bd8c03a4df3c32c6a5aca2a"]]},{"id":"o15","text":"מה ביקש דוד משלמה לעשות לבני ברזילי הגלעדי, ומדוע?","points":8,"need":2,"bonus":false,"groups":[["e5e9939ac2468f4c4519213af046d489c2cbe9ec0f4230ffabd25258272b34b6","2c800bda5f9f34041103a6a0c14da3a41f0616041f03236a2b813dbb605d1d5f","b077f660873a22cb612fc6106301d8a58ac2bee87d710ee94c19caf87daa79f2","97181f3bac90bce02907cb33febffdab1c0222c7a34fa8f98e17ad9aaad4d84c"],["db516ae2f42991e3d5b29bbfe1300c214ae80ba472c3f960c27b23504376fdb8","39ac9ebb42b1c9987e097cd43bafe59b0c7776281641c64c5607d74bb5abb1a3","17603d78348af8b949105512bd89cc8fce26f1517741cd025391ef8e0c06fb0b","511dec52a951b750b11427b52a0336af53580d105d1245b3fd9c01a95248f871"]]},{"id":"o16","text":"מדוע שלמה הבין את בקשת אדוניה לקבל את אבישג כבקשה למלוכה?","points":8,"need":2,"bonus":false,"groups":[["f005d2a762f74d842c3aae2ebba4fe9572d1e1d6d70fce95af96973827a9e140","54f4d2a5e55a3600a2490311671bf3b46abe86f04f608b3af4cb4f0bc92a2594","5c38d7ac3527c4f286e893b8bc3b0e50ef3937f76e173881f6ddcd6927b5286d","ebc212645ef3be79c55089e6ddab27e299388f903fd49a27c0df45924f4e8651","47750e08666cfefe6cf4482a9bc594eafda5336af63ecfc62ae56f41854289e0"],["0b29b312b0dd146acaf4213b85af3d7b676d32df1ab33d9716038292bbcd5641","4408ca28c26d0515f921af3bf1e00b1976dce8898cf6ae02a977c5d87b88e74e","1e19452f3864e7c8400f65cd2cab5ab59f581eaaaaf7a7cd6f6c0f3c1098d114","03133d9b68228002054ca59c0c40fe8374af4d7ab1f5956f10e19bf156547ac8","63e34f81c9553bd723d644087d4d23395f8843046f1760e027b79c2fbdd120c2"]]},{"id":"o17","text":"מדוע שלמה לא הרג את אביתר, ואיזו נבואה התקיימה בגירושו?","points":8,"need":2,"bonus":false,"groups":[["e73e54a846626f6813f19504d925bc4dc6389547627ce28fb334b9184d004ece","78a21f063f03ff7497397ba6ca983cdcaee6f70fc84cc43986a2e14ff57a19cb","cfa4f0f0037638b9d772faa28cf8d8e0c9e4f053314294c024c074480b9ad29f","b4b09cf523f8a1c399e9d2da9910570ade11efb2d3d075fd027e929ec0da7813"],["6381d02ba3de6e2d0c3c9fb8f8a2bb805d46da1473d94e31e70c0d12851325a8","3e0eddb8b030c368b2cf144574177a754b169ec8e6d0870d1a38c7105707a19b","42b3a39b42b4100c1f7c71f5cca141dcbef6d8f2680c263a19da79b689e180cf"]]},{"id":"o18","text":"מה הקשר בין פרק א לפרק ב בעניין \"קרנות המזבח\"?","points":6,"need":2,"bonus":true,"groups":[["30115f64ae63ca7ded65afa2099691da4e70c5fc78c9c82ddfe20e8fb279df12"],["95ad8583d85d272f648a6a098ada92f1f980f9e631459cda786be9d94594e32d"],["6e8329c3b9c863fedcdf395e7476dba875b935b7a3c423f891e702032a3c2c56","cd590ea79f035cc2bc10ac2eb5aa86825e44842121578bfa96676fd563731025","0c02b8473b276f8af8c72aeb1b5258b8688da4e550e6f4b885f057f8906ad623","ad25107df3935fcd79b0f4c10b0cb650a533f3303a5094fb05660eda601e2f88","1169c4cc6bf6a0a81d58df0b1a81b45cba30c7e9ac08a796b45168adc578c863"]]}]}]};
+// Practice quiz runtime. Expects a global CFG built by build.mjs.
+// Answers are never in the page: only salted SHA-256 hashes of them.
+const $ = s => document.querySelector(s);
+const enc = new TextEncoder();
+async function h(s){const b=await crypto.subtle.digest("SHA-256",enc.encode(CFG.salt+s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");}
+const LETTERS = "אבגדהוזח";
+const finals = {"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"};
+function norm(w){return w.toLowerCase().replace(/[֑-ׇ]/g,"").replace(/[ךםןףץ]/g,c=>finals[c]);}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+const fmt = n => String(Math.round(n*10)/10);
+
+/* ---------- render ---------- */
+const form = $("#quiz");
+const host = $("#sections");
+let num = 0;
+CFG.sections.forEach(sec => {
+  const h2 = document.createElement("h2");
+  h2.innerHTML = `${esc(sec.title)} <small>(${esc(sec.sub)})</small>`;
+  host.appendChild(h2);
+  const box = document.createElement("div");
+  host.appendChild(box);
+  sec.items.forEach(q => {
+    const d = document.createElement("div"); d.className = "q"; d.dataset.id = q.id;
+    if (sec.type === "mc") {
+      d.innerHTML = `<div class="stem">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>` +
+        q.options.map((o,j)=>`<label class="opt"><input type="radio" name="${q.id}" value="${j}"><span>${LETTERS[j]}. ${esc(o)}</span></label>`).join("") +
+        `<div class="fb"></div>`;
+    } else if (sec.type === "match") {
+      const sel = name => `<select name="${name}"><option value="">— בחרו —</option>${sec.choices.map(p=>`<option>${esc(p)}</option>`).join("")}</select>`;
+      d.innerHTML = `<div class="${sec.quote ? "quote" : "stem"}">${++num}. ${esc(q.text)} <span class="pts">${fmt(sec.points)} נק'</span></div>
+        <div class="qtrow">${sec.labels.map((lab,k)=>`<label>${esc(lab)}${sel(q.id+"_"+k)}</label>`).join("")}</div><div class="fb"></div>`;
+    } else {
+      const label = q.bonus ? "בונוס:" : (++num) + ".";
+      d.innerHTML = `<div class="stem">${label} ${esc(q.text)} <span class="pts">${fmt(q.points)} נק'</span></div><textarea name="${q.id}" placeholder="כתבו כאן את התשובה..."></textarea><div class="fb"></div>`;
+    }
+    if (q.fig) { const f = document.createElement("div"); f.className = "fig"; f.innerHTML = q.fig; d.firstElementChild.after(f); }
+    box.appendChild(d);
+  });
+});
+
+/* ---------- selection highlight + draft save ---------- */
+const KEY = "quiz:" + CFG.id;
+function markSel(){document.querySelectorAll(".opt").forEach(l=>l.classList.toggle("sel",l.querySelector("input").checked));}
+function save(){try{const data={name:$("#name").value};new FormData(form).forEach((v,k)=>data[k]=v);localStorage.setItem(KEY,JSON.stringify(data));}catch(e){}}
+function load(){try{const data=JSON.parse(localStorage.getItem(KEY)||"{}");if(data.name)$("#name").value=data.name;
+  for(const [k,v] of Object.entries(data)){const els=form.elements[k];if(!els)continue;
+    if(els instanceof RadioNodeList){els.forEach(r=>r.checked=(r.value===v));}else els.value=v;}}catch(e){}markSel();}
+form.addEventListener("change",()=>{markSel();save();});
+form.addEventListener("input",save);$("#name").addEventListener("input",save);
+load();
+
+/* ---------- grading ---------- */
+async function wordHashes(text){
+  const out=new Set();
+  const words=norm(text).split(/[^א-תa-z0-9]+/).filter(Boolean);
+  for(const w of words){
+    const vars=new Set([w]);
+    if(w.length>3 && "והבכלמש".includes(w[0])){vars.add(w.slice(1));
+      if(w.length>4 && "הבכלמש".includes(w[1])) vars.add(w.slice(2));}
+    for(const v of vars) for(let k=3;k<=v.length;k++) out.add(v.slice(0,k));
+  }
+  const arr=[...out];const hs=await Promise.all(arr.map(h));return new Set(hs);
+}
+function fb(el,cls,msg){el.className="fb show "+cls;el.textContent=msg;}
+
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const btn=$("#submit");btn.disabled=true;btn.textContent="מחשב...";
+  const scores = CFG.sections.map(()=>0);
+  let bonus=0, bonusMax=0;
+
+  for (const [si, sec] of CFG.sections.entries()) {
+    for (const q of sec.items) {
+      const box=document.querySelector(`.q[data-id="${q.id}"]`);
+      const f=box.querySelector(".fb");
+      if (sec.type === "mc") {
+        const picked=form.elements[q.id].value;
+        let correct=-1;
+        for(let j=0;j<q.options.length;j++) if(await h("mc|"+q.id+"|"+j)===q.h){correct=j;break;}
+        box.querySelectorAll(".opt").forEach((l,j)=>{l.classList.remove("sel");if(j===correct)l.classList.add("right");else if(String(j)===picked)l.classList.add("wrong");});
+        if(picked===String(correct)){scores[si]+=sec.points;fb(f,"ok","נכון! +"+fmt(sec.points));}
+        else fb(f,"bad",(picked===""?"לא נענתה. ":"לא נכון. ")+"התשובה הנכונה: "+LETTERS[correct]);
+      } else if (sec.type === "match") {
+        const per = sec.points / sec.labels.length;
+        let pts=0;const msgs=[];
+        for (const [k,lab] of sec.labels.entries()) {
+          const s=form.elements[q.id+"_"+k];
+          const ok = s.value && (await h("m|"+q.id+"|"+k+"|"+s.value))===q.h[k];
+          s.classList.add(ok?"right":"wrong");
+          if(ok)pts+=per;else{
+            let ans="";for(const p of sec.choices) if((await h("m|"+q.id+"|"+k+"|"+p))===q.h[k]){ans=p;break;}
+            msgs.push(lab.replace(/[?:]\s*$/,"")+": "+ans);
+          }
+        }
+        scores[si]+=pts;
+        fb(f,pts===sec.points?"ok":pts?"mid":"bad",pts===sec.points?"מצוין! +"+fmt(pts):`+${fmt(pts)}. התשובה הנכונה – `+msgs.join(", "));
+      } else {
+        if (q.bonus) bonusMax += q.points;
+        const txt=form.elements[q.id].value.trim();
+        if(!txt){fb(f,"bad","לא נענתה. 0 נק'");continue;}
+        const hs=await wordHashes(txt);
+        let hit=0;for(const g of q.groups) if(g.some(x=>hs.has(x))) hit++;
+        const got=Math.min(hit,q.need);
+        const pts=Math.round(q.points*got/q.need);
+        if(q.bonus)bonus+=pts;else scores[si]+=pts;
+        fb(f,pts===q.points?"ok":pts?"mid":"bad",`זוהו ${got} מתוך ${q.need} רעיונות מרכזיים · ציון משוער: ${pts}/${q.points}`);
+      }
+    }
+  }
+
+  const total=Math.round(scores.reduce((a,b)=>a+b,0));
+  const name=$("#name").value.trim();
+  const r=$("#result");
+  const pct = total / CFG.max;
+  r.innerHTML=`<div>${name?esc(name)+", ":""}הציון שלך:</div>
+    <div class="grade">${total}${bonus?` <span style="font-size:1.4rem">+ ${bonus} בונוס</span>`:""}</div>
+    <table>
+      ${CFG.sections.map((s,i)=>`<tr><td>${esc(s.short)}${s.type==="open"?" (משוער)":""}</td><td>${fmt(scores[i])} / ${fmt(s.max)}</td></tr>`).join("")}
+      ${bonusMax?`<tr><td>בונוס</td><td>${bonus} / ${bonusMax}</td></tr>`:""}
+    </table>
+    <p class="note">${pct>=.9?"כל הכבוד! 🌟":pct>=.75?"יפה מאוד! כדאי לחזור על מה שפספסת.":"כדאי לחזור על דף ההסברים ולנסות שוב."}</p>`;
+  r.classList.add("show");
+  form.querySelectorAll("input,select,textarea").forEach(x=>x.disabled=true);
+  btn.textContent="הוגש";
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+$("#reset").addEventListener("click",()=>{
+  try{localStorage.removeItem(KEY);}catch(e){}
+  HTMLFormElement.prototype.reset.call(form);
+  form.querySelectorAll("input,select,textarea").forEach(x=>{x.disabled=false;x.classList.remove("right","wrong");});
+  document.querySelectorAll(".opt").forEach(l=>l.classList.remove("right","wrong","sel"));
+  document.querySelectorAll(".fb").forEach(f=>f.className="fb");
+  $("#result").className="";$("#result").innerHTML="";
+  const b=$("#submit");b.disabled=false;b.textContent="הגשה וחישוב ציון";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>

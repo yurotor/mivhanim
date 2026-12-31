@@ -47,7 +47,7 @@ window.EVENTS = [
   { id: "2026-12-24-lashon",     date: "2026-12-24", type: "exam",  subject: "lashon",     title: "מבחן שכבתי בלשון",                  hours: "שעות 1+2", hasContent: true,
     note: "בלוח המקורי מופיע יום ג', אבל 24/12 הוא יום ה' – כדאי לוודא מול המורה" },
   { id: "2026-12-29-science",    date: "2026-12-29", type: "exam",  subject: "science",    title: "מבחן שכבתי במדעים",                 hours: "שעות 3+4", hasContent: true },
-  { id: "2027-01-03-tanach",     date: "2027-01-03", type: "exam",  subject: "tanach",     title: "מבחן שכבתי בתנ\"ך",                 hours: "שעות 1+2", hasContent: false },
+  { id: "2027-01-03-tanach",     date: "2027-01-03", type: "exam",  subject: "tanach",     title: "מבחן שכבתי בתנ\"ך",                 hours: "שעות 1+2", hasContent: true },
   { id: "2027-01-07-math",       date: "2027-01-07", type: "exam",  subject: "math",       title: "מבחן שכבתי במתמטיקה",               hours: "שעות 3+4", hasContent: false },
   { id: "2027-01-10-moed-b",     date: "2027-01-10", type: "makeup",                       title: "מועד ב'",                            hours: "שעות 7+8", subjects: ["world", "arabic", "tanach", "literature", "english", "science", "math", "lashon"] },
   { id: "2027-01-29-report",     date: "2027-01-29", type: "milestone",                    title: "חלוקת תעודות מחצית א'",
